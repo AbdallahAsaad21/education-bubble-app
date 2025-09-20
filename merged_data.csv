@@ -1,0 +1,930 @@
+District_x,PercentageofEducationlevelofresidents-illeterate,PercentageofSchooldropout,PercentageofEducationlevelofresidents-university,PercentageofEducationlevelofresidents-secondary,PercentageofEducationlevelofresidents-intermediate,PercentageofEducationlevelofresidents-vocational,PercentageofEducationlevelofresidents-elementary,PercentageofEducationlevelofresidents-highereducation,Town,District_y,Existence of educational resources - exists,Type and size of educational resources - vocational institute,Existence of educational resources - does not exist,Nb of universities by type - Lebanese University branches,Public school coverage index (number of schools per citizen),Type and size of educational resources - public schools,Type and size of educational resources - universities,Nb of universities by type - Private universities,Type and size of educational resources - private schools
+Mount Lebanon Governorate,2,2,15,15,30,10,25,3, Bireh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,15,2,0,0,30,0,50,5,AAridet Cheikh Zennad,Akkar Governorate,1,0,0,0,2250,1,0,0,0
+North Governorate,5,1,20,15,20,10,10,20,Aaba,North Governorate,0,0,1,0,0,0,0,0,0
+Baabda District,3,5,17,30,20,3,17,10,Aabadiyeh,Baabda District,1,0,0,0,4000,2,0,0,0
+Byblos District,2,2,18,50,18,2,10,0,Aabaydat,Byblos District,0,0,1,0,0,0,0,0,0
+Tyre District,3,5,20,20,30,20,5,2,Aabbesiyyi,Tyre District,1,3,0,0,21500,2,1,1,14
+Bsharri District,2,0,40,20,10,5,5,18,Aabdine,Bsharri District,1,0,0,0,0,0,0,0,1
+Sidon District,5,50,30,10,25,10,15,5,Aabra Saida,Sidon District,1,0,0,0,15000,1,0,0,3
+Batroun District,0,0,40,30,10,10,5,5,Aabrine,Batroun District,0,0,1,0,0,0,0,0,0
+Zgharta District,0,0,40,10,0,20,0,30,Aachach,Zgharta District,1,0,0,0,0,0,0,0,2
+Marjeyoun District,3,0,16,20,22,18,16,5,Aadaysseh Marjaayoun,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,10,5,15,14,15,10,35,1,Aadchit El-Qoussair,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Sidon District,2,1,14,20,40,3,20,1,Aadoussiyeh,Sidon District,1,0,0,0,1790,1,0,0,0
+North Governorate,0,0,20,20,40,10,0,10,Aafsdiq,North Governorate,0,0,1,0,0,0,0,0,0
+Aley District,0,0,12,10,10,5,60,3,Aain Aanoub,Aley District,1,0,0,0,2500,2,0,0,0
+Beqaa Governorate,5,10,10,20,30,10,20,5,Aain Aarab Rachaya,Beqaa Governorate,1,0,0,0,700,1,0,0,0
+Beqaa Governorate,5,0,3,10,20,10,50,2,Aain Aata,Beqaa Governorate,1,0,0,0,2170,1,0,0,0
+Aley District,10,5,10,20,25,10,20,5,Aain Drafil,Aley District,1,1,0,1,4260,1,1,0,1
+Sidon District,1,0,16,35,30,10,5,3,Aain Ed-Delb,Sidon District,1,0,0,0,2000,1,0,0,2
+Byblos District,20,5,20,10,10,20,20,0,Aain Ed-Delbe,Byblos District,0,0,1,0,0,0,0,0,0
+Aley District,0,0,35,35,10,10,5,5,Aain Ej-Jdideh Aaley,Aley District,0,0,1,0,0,0,0,0,0
+Aley District,0,0,20,2,5,10,53,10,Aain El Saydeh,Aley District,0,0,1,0,0,0,0,0,0
+Byblos District,5,0,30,20,15,10,10,10,Aain El-Ghouaybeh,Byblos District,0,0,1,0,0,0,0,0,0
+Matn District,0,0,25,20,20,10,10,15,Aain El-Qabu,Matn District,0,0,1,0,0,0,0,0,0
+Matn District,3,10,35,30,15,2,10,5,Aain Es-Sindiane,Matn District,1,1,0,0,2000,2,0,0,1
+Matn District,0,0,30,30,10,5,20,5,Aain Et-Teffaha,Matn District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,5,5,30,20,18,20,5,2,Aain Et-Tineh-Miniyeh,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,20,2,15,15,15,15,15,5,Aain Ez-Zeit,Akkar Governorate,1,0,0,0,3500,1,0,0,1
+Matn District,0,0,35,10,20,10,10,15,Aain Ez-Zeitouneh,Matn District,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,3,2,20,30,30,2,10,5,Aain Harsha,Beqaa Governorate,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,2,0,20,20,20,15,13,10,Aain Ibl,Bint Jbeil District,0,0,1,0,0,0,0,0,0
+Hasbaya District,20,0,8,10,15,25,20,2,Aain Jarfa,Hasbaya District,0,0,1,0,0,0,0,0,0
+Byblos District,1,0,22,20,40,10,3,4,Aain Jrain,Byblos District,0,0,1,0,0,0,0,0,0
+Byblos District,0,0,20,20,20,10,10,20,Aain Kfaa,Byblos District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,15,10,10,20,20,10,20,5,Aain Kfar Zabad,ZahlÃ© District,1,0,0,0,5000,1,0,0,0
+Aley District,0,20,30,20,10,5,30,5,Aain Ksour,Aley District,0,0,1,0,0,0,0,0,0
+Baabda District,10,0,10,20,25,10,15,10,Aain Mouaffaq,Baabda District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,8,0,20,20,20,10,20,2,Aain Ouzain,Mount Lebanon Governorate,1,0,0,1,2140,1,1,0,0
+Mount Lebanon Governorate,5,10,60,40,30,20,30,10,Aain Qania,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Hasbaya District,2,2,2,15,20,10,50,1,Aain Qinia,Hasbaya District,1,0,0,0,3000,1,0,0,0
+Akkar Governorate,1,0,15,50,30,1,2,1,Aain Tinta,Akkar Governorate,1,1,0,0,566,3,0,0,6
+Aley District,3,0,20,30,25,10,10,2,Aain Traz,Aley District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,10,20,20,15,20,15,5,Aain Yaaqoub,Akkar Governorate,1,1,0,0,3150,1,0,0,0
+Western Beqaa District,0,0,27,20,22,9,20,2,Aain Zebdeh,Western Beqaa District,1,2,0,0,1500,2,0,0,2
+Mount Lebanon Governorate,10,15,20,15,15,20,10,10,Aain Zhalta,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,5,10,10,10,50,10,10,5,Aain challal,Byblos District,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,1,2,15,30,20,20,9,5,Aaita Ej-Jabal,Bint Jbeil District,1,0,0,0,1000,1,0,0,0
+Akkar Governorate,2,3,10,20,30,5,30,3,Aaiyat,Akkar Governorate,1,0,0,0,6800,1,0,0,0
+Akkar Governorate,10,5,15,20,20,10,20,5,Aakkar El-Aatiqa,Akkar Governorate,1,1,0,0,4400,5,0,0,7
+Aley District,10,10,20,20,20,5,20,5,Aaley,Aley District,0,0,1,0,0,0,0,0,0
+Aley District,0,0,55,10,10,10,10,5,Aaley Bsatine,Aley District,1,0,0,0,3000,1,0,0,1
+ZahlÃ© District,5,0,15,30,25,10,10,5,Aali En-Nahri,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Tyre District,0,0,70,14,1,10,0,5,Aalma Ech-Chaab,Tyre District,1,0,0,0,375,2,0,0,1
+Marjeyoun District,1,0,10,15,50,4,20,0,Aalman,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,5,0,25,10,20,10,20,10,Aalmane Ech-Chouf,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,8,8,25,20,10,30,2,Aamaret El-Baykat,Akkar Governorate,1,0,0,0,3000,1,0,0,0
+Akkar Governorate,6,1,5,12,22,10,45,0,Aamayer,Akkar Governorate,1,1,0,0,1500,5,0,0,0
+Byblos District,0,0,60,15,7,10,3,5,Aamchit,Byblos District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,0,26,35,20,5,10,4,Aammatour,Mount Lebanon Governorate,1,0,0,0,4300,1,0,0,0
+Western Beqaa District,15,2,33,10,24,10,1,2,Aammiq Ech-Chouf,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Western Beqaa District,10,5,35,15,15,10,10,5,Aana,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,0,30,15,20,10,20,4,Aandqet,Akkar Governorate,1,0,0,0,0,0,0,0,1
+ZahlÃ© District,2,0,50,10,10,20,3,5,Aanjar (Haouch Moussa),ZahlÃ© District,1,0,0,0,0,0,0,0,3
+Mount Lebanon Governorate,1,2,97,20,3,10,3,3,Aanout,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,2,5,12,20,22,20,20,4,Aanqoun,Sidon District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,100,20,15,20,12,20,12,Aaouaainat Aakkar,Akkar Governorate,1,0,0,0,0,0,0,0,0
+Beqaa Governorate,8,1,10,30,20,15,15,2,Aaqabet Rachaya,Beqaa Governorate,1,1,0,0,2800,1,0,0,0
+Sidon District,10,2,20,20,20,15,10,5,Aaqtanit,Sidon District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,15,5,15,15,20,10,20,5,Aarab Salim,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,10,1,1,2,30,6,50,1,Aarab Tabbaya,Sidon District,0,0,1,0,0,0,0,0,0
+Baabda District,0,1,40,20,15,15,5,5,Aaraiya,Baabda District,1,0,0,0,0,0,0,0,1
+South Governorate,0,0,28,40,6,20,2,4,Aaramta,South Governorate,0,0,1,0,0,0,0,0,0
+South Governorate,2,10,25,10,48,0,15,0,Aaray,South Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,15,1,15,15,15,10,15,15,Aarbet Qozhaiya,Zgharta District,0,0,1,0,0,0,0,0,0
+Zgharta District,15,1,15,30,20,8,10,2,Aarjis,Zgharta District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,1,9,20,20,5,40,1,Aarqa,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,9,1,10,25,20,5,30,1,Aarsal,Baalbek-Hermel Governorate,1,1,0,0,5692,7,0,0,9
+MiniyehâDanniyeh District,0,1,20,20,25,20,10,5,Aassoun,MiniyehâDanniyeh District,1,0,0,0,4000,1,0,0,3
+Matn District,5,10,35,10,20,25,0,5,Aatchaneh,Matn District,1,0,0,0,0,0,0,0,1
+Mount Lebanon Governorate,0,5,15,30,30,15,5,5,Aathrine,Mount Lebanon Governorate,1,0,0,0,0,0,0,0,1
+South Governorate,0,0,0,0,0,0,0,0,Aaychiyeh,South Governorate,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,15,1,25,15,13,12,15,5,Aayha,Beqaa Governorate,1,0,0,0,5700,1,0,0,0
+MiniyehâDanniyeh District,2,0,8,15,30,8,30,7,Aaymar,MiniyehâDanniyeh District,1,0,0,0,2700,1,0,0,0
+Baalbek-Hermel Governorate,5,0,40,12,15,5,15,8,Aaynata Baalbek,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,3,30,30,15,5,10,5,Aayoun Aakkar,Akkar Governorate,1,0,0,0,2650,1,0,0,0
+Akkar Governorate,15,50,20,15,25,5,15,5,Aayoun El-Ghizlane,Akkar Governorate,0,0,0,0,0,0,0,0,0
+Matn District,0,0,35,25,25,10,0,5,Aayroun,Matn District,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,3,0,30,20,10,25,3,9,Aayta Ech-Chaab,Bint Jbeil District,1,1,0,0,6150,2,0,0,3
+Beqaa Governorate,1,1,40,25,5,7,5,17,Aayta El-Foukhar,Beqaa Governorate,1,0,0,0,0,0,0,0,1
+Western Beqaa District,0,0,25,20,20,10,20,5,Aaytanit,Western Beqaa District,1,3,0,0,75,8,1,1,4
+Aley District,5,2,22,20,20,20,10,3,Aaytat,Aley District,1,0,0,0,7000,1,0,0,0
+Tyre District,10,5,15,23,22,4,25,1,Aaytit,Tyre District,0,0,1,0,0,0,0,0,0
+South Governorate,0,0,5,10,30,5,40,10,Aazour,South Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,10,10,20,20,5,30,5,Aazqai,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Keserwan District,1,1,25,20,20,5,25,4,Aazra ouel Aazr,Keserwan District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,0,2,5,16,25,3,50,1,Ablah,ZahlÃ© District,1,0,0,0,3750,1,0,0,1
+Hasbaya District,2,0,10,18,30,0,40,0,Abou Qamha,Hasbaya District,1,2,0,0,13,15,0,0,40
+Byblos District,0,15,8,10,20,10,50,2,Afqa Jbeil,Byblos District,0,0,1,0,0,0,0,0,0
+North Governorate,0,0,10,10,30,10,30,10,Ain Aakrine,North Governorate,0,0,1,0,0,0,0,0,0
+Keserwan District,2,0,24,17,20,12,19,6,Aintoura Kesrouane,Keserwan District,1,0,0,0,0,0,1,1,1
+Zgharta District,2,1,10,20,30,5,30,3,Aintourine,Zgharta District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,0,15,13,20,15,30,2,Alaq,Baalbek-Hermel Governorate,1,1,0,0,12000,1,0,0,1
+Byblos District,5,0,20,20,20,20,10,5,Almat,Byblos District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,2,5,25,30,5,30,0,Amara,Akkar Governorate,1,0,0,0,3000,1,0,0,2
+North Governorate,0,0,80,10,2,2,0,6,Amioun,North Governorate,1,1,0,0,5750,2,0,0,2
+Nabatieh Governorate,3,5,17,10,20,5,40,5,Ansar,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,15,5,28,25,10,10,10,2,Arnoun,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Baabda District,10,4,15,10,30,10,15,10,Arsoun,Baabda District,1,0,0,0,100,15,0,0,15
+Sidon District,5,0,15,20,20,10,25,5,Arzai,Sidon District,1,0,0,0,4500,1,0,0,2
+Tyre District,1,2,10,10,23,10,45,1,Arzoun,Tyre District,0,0,1,0,0,0,0,0,0
+Zgharta District,0,0,25,30,20,10,10,5,Asnoun,Zgharta District,0,0,1,0,0,0,0,0,0
+Batroun District,15,3,20,30,15,5,10,5,Assia,Batroun District,1,0,0,0,0,0,0,0,1
+Zgharta District,5,0,35,10,10,15,5,20,Ayto,Zgharta District,0,0,1,0,0,0,0,0,0
+Matn District,0,0,32,1,1,5,1,60,Baabdat,Matn District,1,0,0,0,0,1,0,0,1
+Mount Lebanon Governorate,4,0,10,25,15,20,20,6,Baadarane,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,10,10,20,25,15,20,5,Baalbek,Baalbek-Hermel Governorate,1,5,0,0,12500,8,1,1,25
+Western Beqaa District,5,0,20,20,30,5,20,0,Baaloul West Bekaa,Western Beqaa District,1,0,0,0,800,1,0,0,0
+Aley District,5,2,28,20,25,5,15,2,Baaouerta,Aley District,1,0,0,0,3500,1,0,0,0
+Mount Lebanon Governorate,3,0,15,25,22,10,20,5,Baaqline,Mount Lebanon Governorate,1,3,0,0,8100,2,1,1,6
+Mount Lebanon Governorate,10,10,28,25,10,10,15,2,Baassir,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Western Beqaa District,1,0,15,35,4,15,25,5,Bab Mareaa,Western Beqaa District,1,0,0,0,0,0,0,0,0
+Akkar Governorate,5,2,7,30,20,15,20,3,Baghdadi,Akkar Governorate,1,1,0,0,0,0,0,0,4
+North Governorate,5,5,7,20,25,10,30,3,Bahbouch,North Governorate,0,0,1,0,0,0,0,0,0
+Aley District,7,10,17,18,25,2,30,1,Baisour,Aley District,1,1,0,0,8000,2,0,0,1
+South Governorate,2,5,25,27,18,4,14,10,Baisour Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,3,10,12,15,25,5,35,5,Bakhaaoun,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,5,0,17,30,20,10,15,3,Bakka,Beqaa Governorate,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,0,0,22,25,25,3,25,0,Bakkifac Rachaya,Beqaa Governorate,0,0,1,0,0,0,0,0,0
+Keserwan District,0,0,46,20,3,10,1,20,Balloune,Keserwan District,0,0,1,0,0,0,0,0,0
+Bsharri District,10,1,30,3,20,4,30,3,Bane,Bsharri District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,20,1,8,15,20,10,25,2,Bany haiyane,Marjeyoun District,0,0,1,0,0,0,0,0,0
+North Governorate,20,70,10,20,20,5,20,5,Barghoun,North Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,2,3,10,10,20,4,50,4,Barja,Mount Lebanon Governorate,1,1,0,0,6750,4,0,0,9
+ZahlÃ© District,2,20,20,20,15,20,13,10,Barr Elias,ZahlÃ© District,1,1,0,0,10000,3,0,0,13
+North Governorate,1,4,19,25,20,20,10,5,Barsa,North Governorate,1,0,0,0,5600,1,1,1,1
+Akkar Governorate,2,1,40,20,5,20,5,8,Basateen Aakar,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,5,20,25,30,10,10,5,Batloun,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,10,10,10,20,20,10,20,10,Batoulay,Tyre District,0,0,1,0,0,0,0,0,0
+North Governorate,2,0,25,30,20,5,8,10,Batroumine,North Governorate,1,0,0,0,0,0,0,0,1
+Batroun District,20,2,20,7,10,15,25,3,Batroun,Batroun District,1,1,0,0,11666,3,1,1,3
+Byblos District,0,5,5,10,20,40,20,5,Bayzoun,Byblos District,0,0,1,0,0,0,0,0,0
+Bsharri District,10,2,22,12,16,18,20,2,Bazaaoun,Bsharri District,0,0,1,0,0,0,0,0,0
+Zgharta District,1,0,9,35,30,10,15,0,Bchannine,Zgharta District,0,0,1,0,0,0,0,0,0
+Bsharri District,14,0,16,14,14,14,14,14,Bcharreh,Bsharri District,1,1,0,0,9652,2,0,0,1
+Batroun District,2,1,25,20,10,15,18,10,Bcheaali,Batroun District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,10,15,40,20,5,10,10,Bchtfine,Mount Lebanon Governorate,1,0,0,0,2800,1,0,0,0
+Aley District,5,1,30,20,5,10,10,20,Bdadoun,Aley District,1,0,0,0,3200,1,0,0,1
+North Governorate,4,5,15,20,22,5,28,6,Bdebba,North Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,10,27,30,20,5,10,3,Bebnine,Akkar Governorate,1,2,0,0,10000,6,0,0,10
+North Governorate,0,0,40,20,20,6,4,10,Bechmizzine,North Governorate,1,0,0,0,0,0,0,0,1
+Baalbek-Hermel Governorate,1,0,28,20,20,20,9,2,Bechouat,Baalbek-Hermel Governorate,1,0,0,0,1750,1,0,0,0
+Batroun District,40,30,10,10,15,10,15,0,Bechtoudar,Batroun District,0,0,1,0,0,0,0,0,0
+Aley District,1,1,50,20,10,5,10,4,Bedghan Oua Ouadi Bedghan,Aley District,1,0,0,0,2000,1,0,0,0
+North Governorate,1,0,15,30,35,10,7,2,Bednayel El-Koura,North Governorate,0,0,1,0,0,0,0,0,0
+South Governorate,0,1,20,35,10,5,10,20,Behnine,South Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,15,100,25,15,15,10,15,5,Behouaita,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,0,15,30,30,20,5,5,10,Beino,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,5,10,20,20,15,15,10,Beit Ayoub,Akkar Governorate,1,0,0,0,3000,1,0,0,0
+Baalbek-Hermel Governorate,7,5,30,15,8,7,20,13,Beit Chama,Baalbek-Hermel Governorate,1,1,0,0,3500,1,0,0,0
+Batroun District,0,0,45,20,20,5,5,5,Beit Chlala,Batroun District,1,0,0,0,300,1,0,0,1
+Mount Lebanon Governorate,0,0,30,20,10,20,5,15,Beit Ed-Dine,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,2,10,10,20,5,40,5,Beit El Haj,Akkar Governorate,1,0,0,0,1000,1,0,0,0
+MiniyehâDanniyeh District,5,4,30,20,10,15,10,10,Beit El-Faqs,MiniyehâDanniyeh District,1,0,0,0,2500,2,0,0,0
+Akkar Governorate,5,2,5,20,20,20,30,0,Beit El-Haouch,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Matn District,0,0,45,20,10,10,10,5,Beit El-Kekko,Matn District,1,0,0,0,27000,1,0,0,4
+MiniyehâDanniyeh District,2,5,3,5,30,10,50,0,Beit Haouik,MiniyehâDanniyeh District,1,0,0,0,1765,1,0,0,0
+Byblos District,10,0,10,10,30,10,20,10,Beit Hbaq,Byblos District,1,0,0,0,0,0,0,0,1
+Beqaa Governorate,10,0,20,20,20,5,10,15,Beit Lahia,Beqaa Governorate,1,0,0,0,0,0,0,0,1
+Bint Jbeil District,6,2,9,15,17,15,34,4,Beit Lif,Bint Jbeil District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,0,39,15,5,15,5,20,Beit Mellat,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Matn District,1,1,24,10,25,10,20,10,Beit Meri,Matn District,1,1,0,0,9500,2,0,0,1
+Bsharri District,10,20,20,20,10,20,10,10,Beit Monzer,Bsharri District,0,0,1,0,0,0,0,0,0
+Zgharta District,2,10,30,20,13,20,5,10,Beit Obeid,Zgharta District,1,0,0,0,2150,2,0,0,1
+Akkar Governorate,3,0,8,12,30,5,40,2,Beit Younes,Akkar Governorate,1,0,0,0,3450,1,0,0,1
+Byblos District,7,1,12,15,35,4,25,2,Bekhaaz,Byblos District,0,0,1,0,0,0,0,0,0
+South Governorate,1,1,10,9,20,30,20,10,Benouati Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,3,5,10,20,40,18,7,2,Bent Jbeil,Bint Jbeil District,1,4,0,1,2800,5,2,1,3
+Beqaa Governorate,5,0,30,25,10,15,10,5,Beqaata Kanaan,Beqaa Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,2,0,1,20,70,2,4,1,Berbara Aakkar,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,5,1,30,30,10,10,10,5,Berbara Jbeil,Byblos District,0,0,1,0,0,0,0,0,0
+Sidon District,0,0,20,20,10,20,10,20,Berti,Sidon District,0,0,1,0,0,0,0,0,0
+Zgharta District,0,15,20,20,20,18,20,2,Beslouqit,Zgharta District,0,0,1,0,0,0,0,0,0
+South Governorate,0,0,20,25,20,20,10,5,Besri Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,0,0,0,0,0,0,0,0,Bestiyat,Tyre District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,0,0,40,15,20,4,20,1,Bezbina,Akkar Governorate,1,0,0,0,566,3,0,0,3
+Aley District,0,0,30,25,28,7,5,5,Bhamdoun El-Mhatta,Aley District,1,0,0,0,0,0,1,1,1
+Matn District,5,0,20,20,20,5,20,10,Bhersaf,Matn District,1,0,0,0,0,0,1,1,0
+Byblos District,0,1,5,5,35,10,40,5,Bichtlida,Byblos District,0,0,1,0,0,0,0,0,0
+Batroun District,0,0,30,23,15,20,10,2,Bijdarfil,Batroun District,0,0,1,0,0,0,0,0,0
+Aley District,1,2,20,20,25,10,20,4,Binnay,Aley District,1,0,0,0,2000,1,0,0,0
+Byblos District,2,0,20,10,25,2,25,16,Bintaael,Byblos District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,15,10,20,20,10,30,5,Biret Aakkar,Akkar Governorate,1,2,0,0,2825,4,0,0,3
+Beqaa Governorate,10,27,5,10,30,3,40,2,Biret Rachaya,Beqaa Governorate,1,0,0,0,6000,2,0,0,0
+Aley District,0,0,30,10,0,40,0,20,Bisrin,Aley District,0,0,1,0,0,0,0,0,0
+Sidon District,5,3,20,20,10,20,5,20,Bissariyeh,Sidon District,0,0,1,0,0,0,0,0,0
+Keserwan District,0,0,5,20,20,10,45,0,Bizhel,Keserwan District,0,0,1,0,0,0,0,0,0
+South Governorate,0,0,55,10,12,10,10,2,Bkassine,South Governorate,1,1,0,0,95,10,0,0,3
+North Governorate,1,5,10,20,30,10,28,1,Bkeftine,North Governorate,1,0,0,0,0,0,0,0,1
+Aley District,3,0,35,10,10,3,35,4,Bkhichtay,Aley District,0,0,1,0,0,0,0,0,0
+Bsharri District,5,0,20,5,48,10,10,2,Blaouza,Bsharri District,1,2,0,0,133,3,0,0,2
+Aley District,0,0,20,20,28,2,25,5,Blaybel,Aley District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,10,5,20,20,20,5,20,5,Blida,Marjeyoun District,1,0,0,0,2500,1,0,0,0
+Aley District,5,0,10,25,25,10,20,5,Bmahray,Aley District,0,0,1,0,0,0,0,0,0
+Aley District,20,0,2,10,8,10,50,0,Bmakine,Aley District,0,0,1,0,0,0,0,0,0
+Baabda District,0,10,20,15,30,10,20,5,Bmaryam,Baabda District,0,0,1,0,0,0,0,0,0
+Sidon District,1,5,13,20,50,4,10,2,Bnaafoul,Sidon District,1,0,0,0,5200,1,0,0,0
+Matn District,10,0,10,10,15,2,10,5,Bnabil,Matn District,0,0,1,0,0,0,0,0,0
+North Governorate,3,5,17,15,22,25,15,3,Bnehran,North Governorate,1,3,0,0,90,5,1,1,5
+Mount Lebanon Governorate,5,0,20,20,15,10,25,5,Bnoueiti,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Aley District,0,0,10,45,35,0,10,0,Bohwara,Aley District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,0,0,30,25,20,10,10,5,Borj Aakkar,Akkar Governorate,1,0,0,0,2500,1,0,0,0
+Marjeyoun District,0,0,15,20,15,5,20,25,Borj El-Moulouk,Marjeyoun District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,2,2,10,20,30,30,7,1,Borj El-Yahoudiyeh,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Tyre District,35,5,5,8,25,5,20,2,Borj En-Naqoura,Tyre District,1,0,0,0,4350,1,0,0,0
+Tyre District,8,7,25,25,9,20,9,4,Borj Rahhal,Tyre District,1,0,0,0,6300,1,0,0,0
+Mount Lebanon Governorate,0,0,12,10,50,20,5,3,Botmeh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Marjeyoun District,2,0,15,40,20,5,5,13,Bouaida,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Keserwan District,2,4,21,30,15,20,10,2,Bouar,Keserwan District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,1,0,6,10,30,1,50,2,Bouarej,ZahlÃ© District,1,0,0,0,3000,1,0,0,0
+Akkar Governorate,5,5,17,30,20,15,10,3,Bourj El Arab,Akkar Governorate,1,4,0,0,3500,2,0,0,4
+Baabda District,10,0,5,10,25,10,35,5,Bourj El-Brajneh,Baabda District,1,1,0,0,27500,8,1,1,54
+Mount Lebanon Governorate,5,3,50,5,10,5,10,15,Bourjein,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,1,0,20,40,25,3,8,3,Boussit,Zgharta District,0,0,1,0,0,0,0,0,0
+Tyre District,5,3,10,20,30,10,20,5,Boustane,Tyre District,1,0,0,0,1400,1,0,0,0
+Akkar Governorate,5,1,4,15,30,5,40,1,Boustane Heresh,Akkar Governorate,1,1,0,0,1200,1,0,0,1
+Baabda District,0,0,0,0,0,0,0,100,Boutchay,Baabda District,0,0,1,0,0,0,0,0,0
+Bsharri District,1,0,75,5,6,5,3,5,Bqaa Kafra,Bsharri District,0,0,0,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,15,8,20,20,10,30,2,Bqaa Sefrine,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Bsharri District,2,2,55,10,5,25,2,1,Bqerqacha,Bsharri District,1,0,0,0,0,0,0,0,0
+Akkar Governorate,5,2,25,15,15,15,25,0,Bqerzla,Akkar Governorate,1,0,0,0,750,2,0,0,1
+Sidon District,5,10,15,21,22,10,22,5,Bqosta,Sidon District,1,0,0,0,0,0,0,0,2
+Nabatieh Governorate,5,0,15,20,20,20,10,10,Braiqeaa,Nabatieh Governorate,1,0,0,0,3200,1,0,0,0
+Sidon District,0,0,60,20,0,10,0,10,Bramiyeh,Sidon District,1,0,0,0,0,0,1,1,2
+Bsharri District,5,0,20,15,30,5,20,5,Breissat,Bsharri District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,2,0,18,30,30,5,10,5,Brih,Mount Lebanon Governorate,1,0,0,0,4000,1,0,0,0
+Baalbek-Hermel Governorate,10,5,6,9,15,4,53,3,Brital,Baalbek-Hermel Governorate,1,1,0,0,12500,2,0,0,8
+Baabda District,3,0,30,21,20,5,20,1,Bsaba Baabda,Baabda District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,0,20,25,25,0,20,10,Bsaba Ech-Chouf,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Matn District,10,0,40,10,10,10,10,10,Bsalim,Matn District,0,0,1,0,0,0,0,0,0
+South Governorate,10,0,15,20,25,10,15,5,Bsalya,South Governorate,0,0,1,0,0,0,0,0,0
+North Governorate,3,0,15,20,30,5,17,10,Bsarma,North Governorate,0,0,1,0,0,0,0,0,0
+North Governorate,0,1,60,20,4,5,2,9,Btaaboura,North Governorate,0,0,1,0,0,0,0,0,0
+Aley District,60,0,8,5,10,5,10,2,Btalloun,Aley District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,15,25,5,0,15,45,5,Btedaai,Baalbek-Hermel Governorate,1,0,0,0,0,0,0,0,1
+Matn District,1,0,35,30,10,5,10,9,Bteghrine,Matn District,1,0,0,0,2500,2,0,0,1
+Baabda District,1,0,30,15,15,9,15,15,Btekhnay,Baabda District,1,0,0,0,800,1,0,0,0
+MiniyehâDanniyeh District,14,13,10,18,20,15,23,0,Btermaz,MiniyehâDanniyeh District,1,0,0,0,7500,1,0,0,0
+North Governorate,1,1,30,15,5,10,4,35,Bterram,North Governorate,1,0,0,0,875,2,0,0,1
+North Governorate,0,2,20,20,35,5,10,10,Btouratij,North Governorate,1,0,0,0,700,1,0,0,2
+Matn District,9,5,35,20,15,10,10,1,Byaqout,Matn District,1,0,0,0,12200,1,0,0,1
+Akkar Governorate,2,3,10,8,30,17,32,1,Bzal,Akkar Governorate,1,1,0,0,3300,1,0,0,1
+North Governorate,10,10,30,20,20,5,10,5,Bziza,North Governorate,1,1,0,0,1300,1,0,0,0
+Keserwan District,1,0,50,30,10,3,3,3,Bzoummar,Keserwan District,0,0,1,0,0,0,0,0,0
+Tyre District,10,0,15,10,25,5,30,5,Chaaitiyeh-Malkiyah,Tyre District,1,0,0,0,2500,2,0,0,0
+Akkar Governorate,5,3,35,7,15,13,10,15,Chadra,Akkar Governorate,1,1,0,0,0,0,0,0,0
+Byblos District,1,0,27,10,30,10,20,2,Chamate,Byblos District,1,0,0,0,550,1,0,0,1
+Aley District,2,0,25,30,20,8,10,5,Chanay,Aley District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,2,15,10,10,5,50,0,Chane,Akkar Governorate,1,0,0,0,2700,1,0,0,0
+Akkar Governorate,5,0,15,5,10,5,10,50,Chaqdouf,Akkar Governorate,1,0,0,0,344,1,0,0,0
+Akkar Governorate,0,0,20,40,30,0,5,5,Charbila,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Hermel District,10,3,10,15,20,24,20,1,Charbine El-Hermel,Hermel District,1,0,0,0,2000,1,0,0,0
+Aley District,5,5,15,15,25,15,20,5,Charoun,Aley District,1,0,0,0,12300,1,0,0,1
+Nabatieh Governorate,10,7,10,15,20,20,20,5,Charqiyeh,Nabatieh Governorate,1,0,0,0,0,1,0,0,1
+Aley District,0,0,20,20,25,5,25,5,Chartoun,Aley District,0,0,1,0,0,0,0,0,0
+Hasbaya District,70,2,5,5,5,5,5,5,Chebaa,Hasbaya District,1,0,0,0,21000,2,0,0,0
+Tyre District,2,5,10,15,25,5,40,3,Chehabiyeh,Tyre District,1,0,0,0,5666,3,0,0,0
+ZahlÃ© District,50,50,2,4,10,3,30,1,Chehabiyeh Faour,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,10,10,35,30,5,10,0,Cheikh Ayash,Akkar Governorate,1,0,0,0,6000,1,0,0,0
+Akkar Governorate,2,2,30,25,15,10,12,6,Cheikh Mohammad,Akkar Governorate,1,1,0,0,2250,1,0,0,3
+Akkar Governorate,0,3,32,27,18,6,12,4,Cheikh Taba,Akkar Governorate,1,1,0,0,1750,2,0,0,1
+Akkar Governorate,10,5,5,20,35,10,20,0,Cheikh Zennad,Akkar Governorate,1,0,0,0,3000,1,0,0,0
+Akkar Governorate,0,0,20,22,30,5,20,3,Cheikhlar,Akkar Governorate,1,0,0,0,2500,2,0,0,2
+Mount Lebanon Governorate,5,5,20,15,17,20,18,5,Chhim,Mount Lebanon Governorate,1,1,0,0,9000,5,0,0,3
+Batroun District,0,0,20,30,20,10,10,10,Chibtine,Batroun District,0,0,1,0,0,0,0,0,0
+Tyre District,1,0,25,14,25,10,20,5,Chihine,Tyre District,0,0,1,0,0,0,0,0,0
+Aley District,0,1,28,20,30,10,10,2,Chimlane,Aley District,1,0,0,0,0,0,0,0,1
+Baabda District,5,7,30,13,15,18,7,12,Chiyah,Baabda District,1,1,0,0,11500,5,0,0,6
+Keserwan District,0,0,47,25,25,0,0,3,Chnanaair,Keserwan District,0,0,1,0,0,0,0,0,0
+South Governorate,1,0,8,10,40,20,20,1,Choualiq Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+Hasbaya District,2,0,8,20,30,10,28,2,Chouaya Hasbaiya,Hasbaya District,1,0,0,0,3895,1,0,0,0
+Aley District,10,10,9,20,20,20,20,0,Choueifat El-Aamrousiyeh,Aley District,1,1,0,0,61818,11,1,1,20
+Baabda District,0,5,6,15,30,5,40,4,Chouit,Baabda District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,5,2,25,15,25,5,20,5,Choukine,Nabatieh Governorate,1,0,0,0,2596,1,0,0,0
+Mount Lebanon Governorate,0,0,25,15,25,0,25,10,Chourit,Mount Lebanon Governorate,1,0,0,0,0,0,0,0,2
+ZahlÃ© District,0,0,10,20,30,5,30,5,Chtaura,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,0,10,30,20,15,15,5,Daghleh,Akkar Governorate,1,0,0,0,0,0,0,0,0
+Beqaa Governorate,1,0,20,30,15,10,15,9,Dahr El-Ahmar,Beqaa Governorate,1,2,0,1,550,10,3,2,6
+Akkar Governorate,2,0,10,20,40,8,20,0,Dahr El-Qanbar,Akkar Governorate,1,0,0,0,250,4,0,0,0
+Matn District,1,0,25,40,10,10,10,4,Dahr Es-Souane El-Matn,Matn District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,0,45,20,15,2,12,5,Dahr Laissine,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,1,1,50,15,5,15,4,10,Dalhoun,Mount Lebanon Governorate,1,0,0,0,2562,1,0,0,0
+Mount Lebanon Governorate,5,2,20,30,20,15,5,5,Damour,Mount Lebanon Governorate,1,1,0,0,5400,1,1,1,2
+Akkar Governorate,10,5,10,20,25,15,15,5,Daoura,Akkar Governorate,1,0,0,0,6000,1,0,0,0
+North Governorate,0,0,30,30,10,10,10,10,Dar Baaechtar,North Governorate,1,0,0,0,0,0,0,0,1
+North Governorate,0,0,25,20,20,5,15,15,Dar Chmizzine,North Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,10,35,15,10,20,10,25,10,Daraiya Ech-Chouf,Mount Lebanon Governorate,1,1,0,0,5200,1,0,0,4
+Keserwan District,20,20,5,20,20,10,20,5,Daraiya Kesrouane,Keserwan District,0,0,1,0,0,0,0,0,0
+Sidon District,5,2,15,25,20,15,15,5,Darb Es-Sim,Sidon District,1,0,0,0,7500,1,0,0,2
+Akkar Governorate,50,0,0,10,15,0,25,0,Darine,Akkar Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,50,10,20,10,10,39,1,Debaal Menie,MiniyehâDanniyeh District,1,0,0,0,1500,2,0,0,0
+Bint Jbeil District,20,8,10,20,20,9,20,1,Debl,Bint Jbeil District,0,0,1,0,0,0,0,0,0
+North Governorate,5,4,28,10,18,17,12,10,Deddeh,North Governorate,1,1,0,0,16165,1,1,1,1
+Tyre District,4,12,20,31,23,10,10,2,Deir Aames,Tyre District,1,0,0,0,3200,1,0,0,0
+MiniyehâDanniyeh District,5,5,24,15,20,20,15,1,Deir Aammar,MiniyehâDanniyeh District,1,1,0,0,4250,4,0,0,2
+Mount Lebanon Governorate,5,0,15,20,15,5,25,15,Deir Baba,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Batroun District,2,0,35,28,15,10,5,5,Deir Billa,Batroun District,0,0,1,0,0,0,0,0,0
+Matn District,5,10,50,15,5,20,5,0,Deir Chamra,Matn District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,35,30,5,17,10,2,30,1,Deir Dalloum,Akkar Governorate,1,1,0,0,13500,1,0,0,2
+Mount Lebanon Governorate,5,0,25,15,10,15,10,10,Deir Dourit,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,2,2,12,20,30,6,30,0,Deir El-Aachayer,Beqaa Governorate,1,0,0,0,1275,1,0,0,0
+Baalbek-Hermel Governorate,5,2,60,5,5,15,5,5,Deir El-Ahmar,Baalbek-Hermel Governorate,1,1,0,0,6000,2,0,0,1
+ZahlÃ© District,0,0,12,20,50,2,10,6,Deir El-Ghazal,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Baabda District,0,0,15,25,25,5,25,5,Deir El-harf,Baabda District,1,0,0,0,0,0,0,0,1
+Akkar Governorate,9,0,11,15,25,0,40,0,Deir Jannine,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,2,15,15,20,25,15,15,8,Deir Kifa,Tyre District,1,0,0,0,2250,2,0,0,0
+Mount Lebanon Governorate,1,0,10,20,35,15,15,4,Deir Koucheh,Mount Lebanon Governorate,1,0,0,0,860,1,0,0,1
+Marjeyoun District,5,0,20,15,20,5,30,5,Deir Mimas,Marjeyoun District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,10,2,19,25,3,40,1,Deir Nbouh,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,40,1,2,5,25,2,25,1,Deir Ntar,Bint Jbeil District,1,0,0,0,7200,1,0,0,0
+Tyre District,5,1,15,40,20,5,10,5,Deir Qanoun El-Aain,Tyre District,0,0,1,0,0,0,0,0,0
+Tyre District,5,3,25,25,20,5,15,5,Deir Qanoun En-Nahr,Tyre District,1,0,0,0,9000,1,0,0,0
+Marjeyoun District,2,1,6,20,50,10,10,2,Deir Siriane,Marjeyoun District,1,0,0,0,3000,1,0,0,0
+Hasbaya District,5,1,20,20,20,10,20,5,Dellafeh,Hasbaya District,0,0,1,0,0,0,0,0,0
+Tyre District,10,2,8,15,25,10,30,2,Derdaghaiya,Tyre District,1,0,0,0,1975,1,0,0,0
+Tyre District,2,2,7,12,50,8,20,1,Dhayra,Tyre District,0,0,1,0,0,0,0,0,0
+North Governorate,1,1,25,30,14,24,5,1,Dhour el hawa,North Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,5,8,10,20,10,40,2,Dibbabiyeh,Akkar Governorate,1,0,0,0,1300,1,0,0,0
+Marjeyoun District,5,23,25,35,12,5,18,0,Dibbine,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,3,3,22,20,15,2,20,18,Dibbiyeh,Mount Lebanon Governorate,1,0,0,1,0,0,2,1,2
+Matn District,1,1,45,25,3,15,3,8,Dik El-Mehdi,Matn District,1,0,0,0,0,0,1,1,2
+Bsharri District,3,0,20,10,35,5,20,7,Dimane,Bsharri District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,15,0,10,15,30,5,20,5,Dmit,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,5,11,20,20,12,25,2,Douair Aadouiyeh,Akkar Governorate,1,0,0,0,0,0,0,0,0
+Batroun District,0,0,40,20,14,10,10,6,Douma,Batroun District,1,1,0,0,1600,2,0,0,0
+Baalbek-Hermel Governorate,2,5,15,30,33,10,5,5,Douris,Baalbek-Hermel Governorate,1,1,0,2,9450,2,2,0,5
+Batroun District,10,0,10,10,40,10,10,10,Edde El-Batroun,Batroun District,1,0,0,0,1250,1,0,0,1
+Byblos District,5,0,40,20,10,10,10,5,Eddeh Jbeil,Byblos District,1,2,0,0,0,0,0,0,0
+Keserwan District,2,7,20,10,20,19,28,1,Eghbe,Keserwan District,0,0,1,0,0,0,0,0,0
+Byblos District,2,2,15,20,25,3,30,5,Ehmej,Byblos District,1,0,0,0,2250,2,0,0,1
+Akkar Governorate,48,40,20,5,5,10,12,0,Ein el Dahab,Akkar Governorate,1,1,0,0,5000,3,0,0,4
+Baalbek-Hermel Governorate,0,30,5,40,25,20,10,0,El Ain,Baalbek-Hermel Governorate,1,0,0,0,9000,2,0,0,4
+Matn District,0,0,60,10,10,5,10,5,El Ghabe,Matn District,0,0,1,0,0,0,0,0,0
+Hasbaya District,0,5,25,30,20,15,5,5,El Kfeir,Hasbaya District,1,0,0,0,1425,2,0,0,1
+Western Beqaa District,3,4,25,28,15,10,15,4,El Marej,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,0,40,30,10,4,5,10,En-Nahriyyi,Akkar Governorate,1,4,0,0,81,6,0,0,9
+North Governorate,10,20,20,5,5,5,5,50,Enfeh,North Governorate,1,0,0,0,3500,2,0,0,0
+Matn District,5,2,10,10,20,10,40,5,Fanar,Matn District,1,0,0,2,0,0,2,0,4
+Keserwan District,5,0,30,30,9,1,20,5,Faraya,Keserwan District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,35,4,5,25,1,60,0,Fard,Akkar Governorate,1,0,0,0,950,1,0,0,0
+Hasbaya District,5,0,20,15,35,5,20,3,Fardis Hasbaiya,Hasbaya District,1,3,0,0,110,10,0,0,7
+Keserwan District,0,0,15,18,30,15,20,2,Fatqa,Keserwan District,1,0,0,0,0,0,0,0,1
+Byblos District,10,5,20,20,20,10,10,10,Fatre,Byblos District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,7,2,6,24,23,12,27,1,Fekehe,Baalbek-Hermel Governorate,1,0,0,0,4500,4,0,0,5
+Byblos District,5,0,30,20,30,5,0,10,Ferhet,Byblos District,0,0,1,0,0,0,0,0,0
+Byblos District,0,0,65,10,10,5,5,5,Fghal,Byblos District,0,0,1,0,0,0,0,0,0
+North Governorate,0,0,25,30,25,3,15,2,Fiaa,North Governorate,1,0,0,0,0,0,0,0,1
+ZahlÃ© District,15,10,10,20,15,20,15,5,Fikani,ZahlÃ© District,1,0,0,0,3700,1,0,0,0
+Hermel District,10,1,10,15,20,15,15,1,Fisan,Hermel District,1,0,0,0,950,1,0,0,0
+Akkar Governorate,15,20,20,10,10,10,35,0,Fnaydek,Akkar Governorate,1,1,0,0,8500,4,0,0,4
+Mount Lebanon Governorate,5,0,26,1,20,13,20,15,Fouara,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,4,3,10,15,20,10,41,0,Fraides,Akkar Governorate,1,0,0,0,750,1,0,0,0
+Matn District,5,15,40,10,15,5,15,10,Fraikeh,Matn District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,4,3,10,15,25,10,34,2,Fraudis Ech-Chouf,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,2,0,20,40,20,6,7,5,Ghabat,Byblos District,0,0,1,0,0,0,0,0,0
+Aley District,10,1,10,15,20,5,35,5,Ghaboune,Aley District,1,0,0,0,2500,1,0,0,0
+Byblos District,2,0,50,18,5,10,5,10,Ghalboun,Byblos District,1,0,0,0,378,1,0,0,2
+Bint Jbeil District,5,20,10,10,40,10,20,5,Ghandouriyet Bent Jbeil,Bint Jbeil District,0,0,1,0,0,0,0,0,0
+Byblos District,0,70,10,40,35,5,10,0,Gharzouz,Byblos District,0,0,1,0,0,0,0,0,0
+Sidon District,5,2,25,30,10,20,5,5,Ghassaniyeh,Sidon District,1,0,0,0,5000,1,0,0,0
+Akkar Governorate,30,10,10,8,20,12,20,0,Ghazayleh,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,2,1,30,40,10,3,5,10,Ghaziyeh,Sidon District,1,0,0,0,17500,2,0,0,3
+Western Beqaa District,5,10,15,25,25,5,20,5,Ghazzeh,Western Beqaa District,1,0,0,0,3000,2,0,0,1
+Matn District,5,0,25,30,15,10,10,5,Ghbaet Bolonya,Matn District,1,0,0,0,0,0,0,0,1
+Keserwan District,2,5,20,15,15,20,20,8,Ghbaleh Kesrouane,Keserwan District,1,0,0,0,0,0,0,0,1
+Keserwan District,5,0,10,25,35,10,10,5,Ghidras,Keserwan District,0,0,1,0,0,0,0,0,0
+Keserwan District,15,0,20,10,20,10,20,5,Ghineh,Keserwan District,0,0,1,0,0,0,0,0,0
+Baabda District,0,0,0,0,0,0,0,100,Ghobairi,Baabda District,1,3,0,1,25000,8,3,2,39
+Byblos District,2,10,38,20,15,10,10,5,Ghoifine,Byblos District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,2,1,30,20,8,15,5,20,Habbouch En-Nabatiyeh,Nabatieh Governorate,1,0,0,0,6500,2,0,0,3
+Bsharri District,1,0,24,20,30,5,10,10,Hadath Ej-Jebbeh,Bsharri District,1,0,0,0,0,0,0,0,1
+Baabda District,10,10,4,20,40,15,10,0,Hadath-Sbeineh,Baabda District,1,1,0,1,59750,2,3,2,20
+Bsharri District,5,2,27,20,20,10,15,3,Hadchit,Bsharri District,0,0,1,0,0,0,0,0,0
+Sidon District,10,0,10,40,30,5,5,0,Hajjeh,Sidon District,0,0,1,0,0,0,0,0,0
+Byblos District,0,0,10,20,25,10,30,5,Hakel,Byblos District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,1,40,10,10,10,20,9,Hakour,Akkar Governorate,1,0,0,0,2500,1,0,0,0
+Byblos District,2,0,18,18,30,10,20,2,Halate,Byblos District,1,0,0,0,10000,1,0,0,0
+Akkar Governorate,5,4,20,10,30,5,20,10,Halba,Akkar Governorate,1,4,0,1,4666,3,2,1,4
+Baalbek-Hermel Governorate,16,15,6,8,35,10,25,0,Halbata,Baalbek-Hermel Governorate,1,0,0,0,6500,1,0,0,0
+Tyre District,5,10,20,25,25,10,15,0,Halloussiyeh,Tyre District,1,0,0,0,4000,1,0,0,0
+Batroun District,0,0,40,15,20,5,15,5,Hamat,Batroun District,1,0,0,0,4700,1,0,0,0
+Baabda District,5,1,12,25,25,15,15,3,Hammana,Baabda District,1,2,0,0,361,3,0,0,3
+Tyre District,1,6,5,30,50,5,5,4,Hanaouay,Tyre District,1,1,0,0,3000,1,0,0,1
+Beqaa Governorate,5,0,40,10,15,5,15,10,Haouch El Qinnabeh Rachaya,Beqaa Governorate,0,0,1,0,0,0,0,0,0
+Western Beqaa District,3,2,5,25,25,10,30,2,Haouch El-Harime,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,3,30,15,30,5,10,5,Haouch En-Nabi,Baalbek-Hermel Governorate,1,0,0,0,2500,1,0,0,0
+Baalbek-Hermel Governorate,5,40,18,10,10,15,40,2,Haouch Er-Rafqa,Baalbek-Hermel Governorate,1,0,0,0,3500,2,0,0,1
+ZahlÃ© District,10,2,12,20,20,5,30,3,Haouch Hala,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,0,0,20,10,45,3,20,2,Haouch Tall Safiyeh,Baalbek-Hermel Governorate,1,0,0,0,2500,1,0,0,0
+Baalbek-Hermel Governorate,1,1,13,20,20,5,40,1,Haouche Barada,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,2,18,20,10,30,10,2,Haql el Aazimeh,MiniyehâDanniyeh District,1,0,0,0,871,1,0,0,0
+Baalbek-Hermel Governorate,0,5,20,25,20,15,10,10,Harabta,Baalbek-Hermel Governorate,1,0,0,0,10000,1,0,0,0
+Baabda District,0,0,22,30,10,8,20,10,Haret Es-Sit,Baabda District,0,0,1,0,0,0,0,0,0
+Zgharta District,5,1,10,20,24,15,25,1,Haret Fouar,Zgharta District,0,0,1,0,0,0,0,0,0
+Baabda District,8,0,12,14,21,10,32,3,Haret Hreik,Baabda District,1,4,0,0,33333,3,2,2,14
+Mount Lebanon Governorate,0,0,15,20,30,5,22,8,Haret Jandal,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,5,10,15,20,20,10,25,5,Haret Saida,Sidon District,1,0,0,0,25000,2,0,0,2
+South Governorate,10,38,20,20,30,10,8,2,Harf,South Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,4,0,20,30,18,20,6,2,Harf Es-Sayad,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,5,1,15,15,25,15,20,5,Harouf,Nabatieh Governorate,1,0,0,0,16198,1,0,0,3
+Hasbaya District,2,7,7,30,40,5,15,1,Hasbaiya,Hasbaya District,1,1,0,0,3070,4,0,0,5
+Baabda District,0,0,50,20,10,10,5,5,Hasbaiya El-Matn,Baabda District,0,0,1,0,0,0,0,0,0
+Byblos District,0,1,20,30,25,10,10,4,Hasrayel,Byblos District,0,0,1,0,0,0,0,0,0
+Bsharri District,0,0,30,25,15,10,10,10,Hasroun,Bsharri District,1,1,0,0,6600,1,0,0,2
+Akkar Governorate,5,4,13,25,20,15,20,2,Hayshe,Akkar Governorate,1,1,0,0,2100,2,0,0,0
+Akkar Governorate,10,10,5,20,25,10,30,0,Hayssa,Akkar Governorate,1,1,0,0,4000,2,0,0,1
+Akkar Governorate,25,1,15,10,25,5,20,0,Haytla,Akkar Governorate,1,0,0,0,1300,1,0,0,0
+South Governorate,0,0,40,20,10,10,10,10,Haytoura,South Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,5,10,10,20,20,34,1,Hayzouq,Akkar Governorate,1,0,0,0,3000,1,0,0,1
+MiniyehâDanniyeh District,1,0,25,25,10,20,14,5,Hazmiyet-Miniyeh,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Byblos District,5,10,20,15,15,25,15,5,Hdeine,Byblos District,0,0,1,0,0,0,0,0,0
+Hasbaya District,2,25,30,20,10,20,15,3,Hebbariyeh,Hasbaya District,1,0,0,0,7305,1,0,0,1
+Akkar Governorate,2,0,40,30,23,0,5,0,Hedd,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,0,0,20,20,15,25,15,5,Helouet Rachaya,Beqaa Governorate,1,0,0,0,650,1,0,0,0
+Batroun District,1,0,10,30,30,5,10,14,Heri,Batroun District,1,0,0,0,1000,1,0,0,0
+Hermel District,4,29,10,15,28,20,18,5,Hermel,Hermel District,1,5,0,0,3818,11,0,0,9
+South Governorate,2,0,18,40,17,6,12,5,Hidab,South Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,13,0,8,12,18,16,27,6,Hilan,Zgharta District,1,0,0,0,3500,1,0,0,0
+Byblos District,0,5,35,20,10,5,10,20,Hjoula,Byblos District,0,0,1,0,0,0,0,0,0
+Baabda District,15,3,15,15,20,10,20,5,Hlaliyeh ,Baabda District,1,0,0,0,1200,1,0,0,0
+Akkar Governorate,1,2,2,10,10,8,68,1,Hmaireh Aakkar,Akkar Governorate,1,0,0,0,1100,1,0,0,0
+Tyre District,8,90,12,20,5,5,40,10,Hmairi Sour,Tyre District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,2,10,30,15,25,10,5,Hocheb,Akkar Governorate,1,0,0,0,2250,1,0,0,0
+Akkar Governorate,10,3,10,5,20,10,40,5,Houaich,Akkar Governorate,1,0,0,0,2500,2,0,0,1
+Nabatieh Governorate,5,2,10,20,31,10,20,4,Houmine El-Faouqa,Nabatieh Governorate,1,0,0,0,5200,1,0,0,0
+Nabatieh Governorate,5,0,10,15,25,5,35,5,Houmine Et-Tahta,Nabatieh Governorate,1,0,0,0,5600,1,0,0,0
+MiniyehâDanniyeh District,10,0,10,10,20,15,30,5,Howara,MiniyehâDanniyeh District,1,0,0,0,200,1,0,0,0
+Akkar Governorate,1,3,30,10,20,5,30,4,Hrar,Akkar Governorate,1,0,0,0,2750,2,0,0,2
+Byblos District,0,0,79,5,5,5,3,3,Hsarat,Byblos District,1,0,0,0,1780,1,0,0,0
+Keserwan District,5,35,15,35,20,5,15,5,Hsayn,Keserwan District,0,0,1,0,0,0,0,0,0
+Byblos District,10,0,20,10,20,5,30,5,Hsoun,Byblos District,1,0,0,0,0,1,0,0,0
+Baalbek-Hermel Governorate,1,10,20,40,20,3,10,6,Iaat,Baalbek-Hermel Governorate,1,0,0,0,0,0,0,0,1
+Marjeyoun District,0,0,0,0,0,0,0,0,Ibl Es-Saqi,Marjeyoun District,1,0,0,0,0,0,0,0,0
+Akkar Governorate,10,1,20,35,10,10,10,5,Idbil,Akkar Governorate,1,0,0,0,3000,1,0,0,0
+Aley District,10,1,8,15,25,10,30,2,Ighmid,Aley District,0,0,1,0,0,0,0,0,0
+Zgharta District,2,2,20,20,20,5,18,15,Ijbaa,Zgharta District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,15,20,20,10,25,5,20,5,Ilat,Akkar Governorate,1,0,0,0,1300,1,0,0,0
+Sidon District,10,2,5,10,18,5,50,2,Insariyeh,Sidon District,1,0,0,0,3375,2,0,0,0
+MiniyehâDanniyeh District,10,70,25,15,20,5,20,5,Izal,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,5,5,15,20,25,10,20,5,Jadra,Mount Lebanon Governorate,1,0,0,0,0,0,1,1,1
+Byblos District,0,0,35,50,0,10,0,5,Jaj,Byblos District,1,0,0,0,0,0,0,0,1
+Matn District,3,2,15,30,30,7,7,8,Jall Ed-Dib,Matn District,1,0,0,1,33700,1,2,1,1
+Nabatieh Governorate,5,0,30,10,25,15,5,10,Jarjouaa,Nabatieh Governorate,1,0,0,0,4000,1,0,0,0
+South Governorate,0,0,15,25,25,5,25,5,Jarmaq,South Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,8,10,20,25,25,10,10,2,Jbaa En-Nabatiyeh,Mount Lebanon Governorate,1,0,0,0,400,1,0,0,0
+Nabatieh Governorate,1,5,30,30,2,30,2,5,Jbaa En-Nabatiyeh-Ein-Boswar,Nabatieh Governorate,1,1,0,0,1131,3,0,0,0
+Tyre District,0,0,0,0,0,0,0,0,Jbal El-Botm,Tyre District,1,0,0,0,2500,1,0,0,1
+Byblos District,9,8,20,17,14,17,19,4,Jbeil,Byblos District,1,2,0,0,12000,4,0,0,4
+Baalbek-Hermel Governorate,5,3,10,20,45,5,5,10,Jbouleh,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Keserwan District,0,0,15,20,20,15,25,5,Jdaidet Ghazir,Keserwan District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,1,0,35,25,20,10,4,5,Jdaidet Marjaayoun,Marjeyoun District,1,2,0,0,1250,2,0,0,3
+Mount Lebanon Governorate,5,1,18,15,25,10,25,2,Jdeidet Ech-Chouf,Mount Lebanon Governorate,1,1,0,0,8000,2,0,0,1
+Akkar Governorate,0,2,0,0,10,0,10,80,Jdidet Ej-Joumeh,Akkar Governorate,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,20,20,19,10,20,10,20,1,Jdita,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,2,10,16,25,25,10,20,2,Jebrayel,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Sidon District,20,0,5,30,30,0,15,0,Jenjlaya,Sidon District,0,0,1,0,0,0,0,0,0
+South Governorate,10,0,35,10,10,5,20,10,Jensnaya,South Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,0,0,40,30,7,10,3,10,Jeoddayel Jbeil,Byblos District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,10,10,20,25,9,30,1,Jermanya,Akkar Governorate,1,0,0,0,2500,1,0,0,0
+South Governorate,2,0,50,20,10,10,5,3,Jernaya,South Governorate,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,2,2,10,15,25,5,40,3,Jibchit,Nabatieh Governorate,1,0,0,0,9000,2,0,0,4
+Mount Lebanon Governorate,1,2,20,25,25,3,25,1,Jiyeh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,5,20,20,20,0,40,0,Jmailiyeh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,6,2,11,15,26,6,26,10,Jouaiya,Tyre District,0,0,1,0,0,0,0,0,0
+Baabda District,5,0,20,15,25,10,20,5,Jouar El-Haouz,Baabda District,1,0,0,0,130,10,0,0,5
+Western Beqaa District,2,10,15,25,20,10,23,5,Joubb Jannine,Western Beqaa District,1,1,0,0,4100,2,1,1,3
+Baabda District,0,0,40,10,5,30,1,14,Jouret Arsoun,Baabda District,1,1,0,0,18,5,0,0,9
+Matn District,0,0,20,30,25,0,20,5,Jouret El-Ballout,Matn District,1,0,0,0,0,0,0,0,1
+Byblos District,0,0,50,25,3,5,0,17,Kafr,Byblos District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,7,0,16,12,28,3,28,6,Kafr Harra,Akkar Governorate,0,0,0,0,0,0,0,0,0
+South Governorate,0,0,20,25,42,5,5,3,Kafr Jarrah,South Governorate,0,0,1,0,0,0,0,0,0
+North Governorate,0,0,15,20,40,20,0,5,Kafr Saroun,North Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,5,0,10,10,20,15,35,5,Kafr horra,Zgharta District,1,0,0,0,1100,1,0,0,0
+Bint Jbeil District,10,30,40,10,10,10,10,10,Kafra Bent Jbeil,Bint Jbeil District,1,0,0,0,1400,2,0,0,1
+Western Beqaa District,5,1,20,30,20,5,15,5,Kafraiya West Bekaa,Western Beqaa District,1,0,0,0,1600,1,0,0,0
+North Governorate,2,0,10,30,20,5,30,3,Kafraya El-Koura,North Governorate,1,0,0,0,2000,1,0,0,0
+Akkar Governorate,10,2,10,10,20,10,35,5,Kafrnoun,Akkar Governorate,1,0,0,0,110,1,0,0,1
+Sidon District,1,0,40,25,10,10,10,4,Kafrya,Sidon District,0,0,1,0,0,0,0,0,0
+North Governorate,0,0,40,10,10,10,10,20,Kaftoun,North Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,0,5,20,25,20,10,15,10,Kahef Maloul,MiniyehâDanniyeh District,1,0,0,0,665,1,0,0,0
+Mount Lebanon Governorate,5,0,20,15,15,10,15,20,Kahlouniet Ech-Chouf,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Western Beqaa District,10,5,3,10,20,10,45,2,Kamed El-Laouz,Western Beqaa District,1,0,0,0,0,0,0,0,4
+Beqaa Governorate,12,0,10,20,30,3,23,2,Kaoukaba Bou Arab,Beqaa Governorate,1,0,0,0,500,2,0,0,0
+Sidon District,5,5,15,15,25,20,15,5,Kaoutariyet Es-Siyad,Sidon District,1,0,0,0,3000,1,0,0,1
+MiniyehâDanniyeh District,10,0,5,20,25,3,35,2,Karm El-Mohr,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Zgharta District,1,0,24,30,30,5,10,0,Karm Saddeh,Zgharta District,1,1,0,0,1200,1,0,0,1
+Akkar Governorate,10,5,1,5,30,4,50,0,Karm Zebdine,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,3,20,25,25,10,20,10,7,Ketermaya,Mount Lebanon Governorate,1,1,0,0,10500,1,0,0,2
+Aley District,2,2,25,30,15,10,10,8,Keyfoun,Aley District,0,0,1,0,0,0,0,0,0
+Batroun District,0,0,50,25,10,5,5,5,Kfar Aabida,Batroun District,0,0,1,0,0,0,0,0,0
+Aley District,5,0,30,20,20,5,20,0,Kfar Aamay,Aley District,0,0,1,0,0,0,0,0,0
+Matn District,0,0,15,30,30,10,10,5,Kfar Aaqab,Matn District,0,0,1,0,0,0,0,0,0
+North Governorate,5,5,20,30,20,10,10,5,Kfar Aaqqa,North Governorate,1,1,0,0,1333,3,1,1,0
+Byblos District,2,0,25,30,20,10,10,3,Kfar Baal,Byblos District,0,0,1,0,0,0,0,0,0
+Sidon District,2,2,23,40,10,5,10,10,Kfar Beit,Sidon District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,2,2,10,18,25,22,20,3,Kfar Bibnine,MiniyehâDanniyeh District,1,0,0,0,3185,1,0,0,0
+Sidon District,2,0,15,50,10,5,10,8,Kfar Chellal,Sidon District,0,0,1,0,0,0,0,0,0
+Hasbaya District,1,1,3,10,15,3,20,1,Kfar Chouba,Hasbaya District,1,0,0,0,666,3,0,0,0
+Baalbek-Hermel Governorate,15,2,10,10,15,10,30,10,Kfar Dane,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,0,2,10,10,30,10,39,1,Kfar Denis,Beqaa Governorate,1,0,0,0,2693,1,0,0,0
+Keserwan District,5,1,25,15,20,15,15,5,Kfar Dibiane,Keserwan District,1,0,0,0,7000,2,0,0,1
+Bint Jbeil District,5,20,10,10,20,25,25,5,Kfar Dounine,Bint Jbeil District,1,1,0,0,8000,1,0,0,0
+South Governorate,0,0,20,20,20,10,15,15,Kfar Falous,South Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,5,0,30,20,10,15,5,15,Kfar Faqoud,Mount Lebanon Governorate,1,0,0,0,3000,1,0,0,0
+MiniyehâDanniyeh District,10,10,20,30,20,5,10,5,Kfar Habou,MiniyehâDanniyeh District,1,1,0,0,5000,1,0,0,0
+Hasbaya District,0,1,5,25,30,5,35,0,Kfar Hamam,Hasbaya District,0,0,0,0,0,0,0,0,0
+Sidon District,7,0,10,20,25,5,30,3,Kfar Hatta Saida,Sidon District,1,0,0,0,4000,2,0,0,0
+Batroun District,2,0,40,20,15,3,10,10,Kfar Hay,Batroun District,0,0,1,0,0,0,0,0,0
+North Governorate,1,1,35,15,25,10,10,4,Kfar Hazir,North Governorate,1,0,0,0,2500,1,0,0,0
+Batroun District,5,0,10,10,30,10,25,10,Kfar Hilda,Batroun District,1,0,0,0,1100,1,0,0,0
+South Governorate,5,0,10,30,30,5,10,10,Kfar Houneh,South Governorate,0,0,1,0,0,0,0,0,0
+Keserwan District,0,1,13,10,20,15,40,2,Kfar Jreif,Keserwan District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,0,40,20,13,20,25,20,1,Kfar Kila,Marjeyoun District,1,0,0,0,5500,1,0,0,1
+Aley District,5,0,20,20,20,5,30,0,Kfar Matta,Aley District,1,0,0,0,6000,1,0,0,0
+Sidon District,2,2,10,15,30,10,30,3,Kfar Melki Saida,Sidon District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,2,10,30,30,20,5,8,5,Kfar Nabrakh,Mount Lebanon Governorate,1,0,0,0,9500,1,0,0,0
+Beqaa Governorate,10,0,4,4,40,1,40,0,Kfar Qouq,Beqaa Governorate,1,0,0,0,4120,1,0,0,0
+Nabatieh Governorate,2,1,20,13,38,15,10,2,Kfar Roummane,Nabatieh Governorate,1,0,0,0,3250,4,0,0,1
+Baabda District,2,10,20,10,20,20,18,10,Kfar Selouane,Baabda District,1,0,0,0,5000,1,0,0,0
+Nabatieh Governorate,10,1,12,26,25,4,15,8,Kfar Sir,Nabatieh Governorate,1,1,0,0,15000,1,0,0,1
+Matn District,0,0,50,15,10,10,10,20,Kfar Tay El-Matn,Matn District,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,1,2,25,20,24,10,15,5,Kfar michki,Beqaa Governorate,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,1,1,14,30,25,14,15,1,Kfarfila,Nabatieh Governorate,1,0,0,0,3300,1,0,0,2
+Zgharta District,2,0,30,20,18,20,5,5,Kfarfou,Zgharta District,0,0,1,0,0,0,0,0,0
+North Governorate,0,0,35,25,10,20,5,5,Kfarhata ,North Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,0,0,0,0,0,0,0,0,Kfarhata Zgharta,Zgharta District,0,0,1,0,0,0,0,0,0
+Zgharta District,10,5,5,20,35,9,20,1,Kfarsghab,Zgharta District,1,0,0,0,778,1,0,0,0
+Akkar Governorate,8,1,10,20,30,10,20,2,Kfartoun,Akkar Governorate,1,1,0,0,2425,2,0,0,2
+Zgharta District,10,2,3,5,30,10,40,2,Kfaryachit,Zgharta District,1,0,0,0,0,0,0,0,1
+ZahlÃ© District,2,5,25,20,20,5,20,8,Kfarzabad,ZahlÃ© District,1,0,0,0,4250,2,0,0,0
+Zgharta District,0,0,0,0,0,0,0,0,Kfarzaina,Zgharta District,1,0,0,0,0,1,0,0,1
+Byblos District,8,0,10,20,25,10,25,2,Kfoun,Byblos District,0,0,1,0,0,0,0,0,0
+Batroun District,2,5,45,20,2,15,2,14,Kfour El-Aarbi,Batroun District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,2,15,10,15,10,5,10,5,Kfour En-Nabatieh,Nabatieh Governorate,1,0,0,0,3500,2,0,0,1
+Hasbaya District,1,0,30,19,18,7,22,3,Khalwat,Hasbaya District,1,0,0,0,0,1,0,0,0
+Byblos District,2,0,15,20,20,8,10,25,Kharbe,Byblos District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,0,0,84,3,2,4,1,6,Kharnoub,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Sidon District,3,1,22,30,15,5,15,10,Khartoum,Sidon District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,3,0,5,10,30,10,40,2,Khat el Petrol,Akkar Governorate,1,0,0,0,1500,1,0,0,0
+Matn District,0,3,18,25,25,6,24,2,Khinchara,Matn District,1,0,0,0,0,0,0,0,1
+Mount Lebanon Governorate,3,0,30,20,20,9,8,10,Khirbet Bisri,Mount Lebanon Governorate,1,0,0,0,0,0,0,0,2
+Akkar Governorate,5,3,29,30,15,15,5,1,Khirbet Char,Akkar Governorate,1,0,0,0,2700,1,0,0,0
+Akkar Governorate,10,2,5,10,15,10,50,0,Khirbet Daoud Aakkar,Akkar Governorate,1,2,0,0,500,4,0,0,6
+Akkar Governorate,5,1,40,10,20,10,15,0,Khirbet Jord,Akkar Governorate,1,0,0,0,650,1,0,0,0
+Western Beqaa District,5,30,30,10,5,10,20,20,Khirbet Qanafar,Western Beqaa District,1,1,0,0,0,0,0,0,2
+Beqaa Governorate,3,5,25,12,22,15,22,1,Khirbet Rouha,Beqaa Governorate,1,1,0,0,10000,1,0,0,1
+Baalbek-Hermel Governorate,0,10,10,20,30,10,30,0,Khodr Baalbek,Baalbek-Hermel Governorate,1,0,0,0,6500,1,0,0,1
+Baabda District,1,2,35,25,5,25,4,5,Khreibet Baabda,Baabda District,1,1,0,0,69,13,0,0,8
+Akkar Governorate,3,10,7,10,20,10,50,0,Khreibet Ej-Jindi,Akkar Governorate,1,1,0,0,5500,1,1,1,1
+Sidon District,10,0,20,20,10,5,30,5,Khzaiz,Sidon District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,0,30,20,30,5,10,5,Kleyleh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,20,0,10,30,10,40,0,Kneisset Aakkar,Akkar Governorate,1,0,0,0,4000,1,0,0,0
+Mount Lebanon Governorate,5,0,30,15,20,5,20,5,Kneisset Ech-Chouf,Mount Lebanon Governorate,1,0,0,1,400,2,2,1,6
+Akkar Governorate,10,1,10,15,25,2,35,3,Kouachra,Akkar Governorate,1,2,0,0,2000,2,0,0,4
+Hermel District,2,2,5,8,17,5,60,3,Kouakh,Hermel District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,10,10,20,28,10,20,2,Koueikhat,Akkar Governorate,1,0,0,0,4500,1,0,0,0
+Bint Jbeil District,3,30,10,20,25,7,30,5,Kounine,Bint Jbeil District,1,0,0,0,8500,1,0,0,0
+Batroun District,1,0,30,30,10,20,5,4,Kour,Batroun District,0,0,1,0,0,0,0,0,0
+North Governorate,3,1,30,15,10,10,7,25,Kousba,North Governorate,1,0,0,0,4000,2,0,0,0
+Akkar Governorate,2,1,30,20,20,10,10,8,Kroum El-Aarab,Akkar Governorate,1,0,0,0,1500,1,0,0,0
+Western Beqaa District,2,1,10,15,30,5,30,8,Lala,Western Beqaa District,1,2,0,2,3700,1,5,3,1
+Byblos District,8,3,5,20,20,2,5,40,Lassa,Byblos District,0,0,1,0,0,0,0,0,0
+South Governorate,2,0,12,35,35,5,7,2,Lebaa,South Governorate,1,0,0,0,1000,2,0,0,0
+Byblos District,1,0,20,22,20,20,15,2,Lehfed,Byblos District,0,0,1,0,0,0,0,0,0
+South Governorate,1,5,30,10,10,20,9,20,Louayzet Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,5,5,15,30,20,15,10,5,Loubieh,Sidon District,1,0,0,0,3535,1,0,0,0
+Byblos District,0,0,30,20,0,30,0,20,Maad,Byblos District,1,1,0,0,0,0,0,0,1
+Keserwan District,10,0,20,20,15,15,15,5,Maarab,Keserwan District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,5,10,20,25,20,15,5,Maaraboun,Baalbek-Hermel Governorate,1,0,0,0,3600,1,0,0,0
+Tyre District,2,0,9,20,30,8,30,1,Maarakeh,Tyre District,1,1,0,0,6000,2,0,0,1
+Aley District,30,20,5,10,20,5,30,0,Maasrati,Aley District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,1,0,24,20,20,15,15,5,Maasser Beit Ed-Dine,Mount Lebanon Governorate,1,2,0,1,362,4,2,1,3
+Keserwan District,1,5,15,30,20,9,20,5,Maaysra Kesrouane,Keserwan District,1,1,0,0,2300,1,0,0,2
+Western Beqaa District,1,2,20,25,15,15,20,3,Machghara,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,3,12,20,20,10,30,3,Machha,Akkar Governorate,1,0,0,0,4000,2,0,0,3
+South Governorate,3,0,20,20,25,4,15,13,Machmoucheh,South Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,20,10,10,20,10,10,20,10,Machta Hammoud,Akkar Governorate,1,1,0,0,13000,1,0,0,2
+Akkar Governorate,1,1,10,33,35,5,15,1,Machta Hassan,Akkar Governorate,1,0,0,0,2000,2,0,0,0
+Sidon District,0,0,20,50,10,10,5,5,Maghdoucheh,Sidon District,0,0,1,0,0,0,0,0,0
+Bsharri District,10,0,25,24,20,10,10,1,Magher wbala,Bsharri District,0,0,1,0,0,0,0,0,0
+Tyre District,15,0,29,15,20,10,10,1,Mahrouna,Tyre District,1,0,0,0,500,2,0,0,2
+Akkar Governorate,5,3,5,10,30,15,30,5,Majdala,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,4,0,7,20,20,5,40,4,Majdaloun,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,0,30,30,20,10,0,10,Majdalouna,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,13,4,2,3,25,4,52,1,Majdel,Tyre District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,2,40,12,20,40,8,10,8,Majdel Aanjar,ZahlÃ© District,1,1,0,0,0,2,0,0,3
+Aley District,5,0,8,20,30,5,30,2,Majdel Baana,Aley District,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,2,0,10,7,30,1,50,0,Majdel Balhis,Beqaa Governorate,1,1,0,0,950,1,0,0,0
+Byblos District,0,3,0,25,0,25,0,0,Majdel El-Aqoura,Byblos District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,5,3,15,30,20,10,15,5,Majdel El-Meouch,Mount Lebanon Governorate,1,0,0,0,0,0,0,0,1
+Marjeyoun District,1,1,5,50,22,15,6,1,Majdel Selm,Marjeyoun District,1,0,0,0,5400,2,0,0,1
+North Governorate,5,0,20,20,20,20,10,5,Majdel el-Koura,North Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,2,1,25,18,20,15,10,10,Majdelyoun,Sidon District,0,0,1,0,0,0,0,0,0
+Tyre District,5,5,20,20,15,25,10,5,Majdelzoun,Tyre District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,1,1,12,15,39,10,20,3,Makseh,ZahlÃ© District,1,0,0,0,5000,1,0,0,0
+Tyre District,2,10,5,10,30,3,50,0,Malkiyah Village,Tyre District,0,0,1,0,0,0,0,0,0
+Western Beqaa District,6,5,10,10,20,10,40,4,Mansoura,Western Beqaa District,1,0,0,0,4000,1,0,0,0
+Akkar Governorate,2,0,10,30,18,30,7,3,Mansoura ,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Aley District,0,0,30,20,10,20,10,10,Mansouriyet Bhamdoun,Aley District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,2,0,10,20,50,10,5,3,Maqneh,Baalbek-Hermel Governorate,1,0,0,0,0,0,0,0,0
+Matn District,0,1,5,40,35,4,15,1,Mar Boutros Karm Et-Tine,Matn District,0,0,1,0,0,0,0,0,0
+Matn District,0,0,45,10,0,20,0,25,Mar Chaaya,Matn District,0,0,1,0,0,0,0,0,0
+Batroun District,0,0,80,2,0,1,0,17,Mar Mama,Batroun District,0,0,1,0,0,0,0,0,0
+Hasbaya District,2,0,13,30,40,5,10,0,Marj Ez-Zouhour (Haouch El-Qinnaabeh),Hasbaya District,1,0,0,0,1600,1,0,0,0
+Marjeyoun District,5,1,10,20,20,15,30,0,Markaba,Marjeyoun District,1,0,0,0,2700,1,0,0,0
+ZahlÃ© District,10,5,20,10,5,10,5,40,Massa,ZahlÃ© District,1,0,0,0,40000,1,0,0,0
+Akkar Governorate,5,10,8,10,25,9,40,3,Massaaoudiyeh,Akkar Governorate,1,0,0,0,8000,1,0,0,0
+Matn District,1,0,21,25,17,5,30,1,Mayasseh,Matn District,1,0,0,0,1300,1,0,0,1
+Western Beqaa District,10,2,10,15,27,15,20,3,Maydoun,Western Beqaa District,1,0,0,0,1500,1,0,0,0
+Nabatieh Governorate,15,3,11,15,25,10,20,4,Mayfadoun,Nabatieh Governorate,1,0,0,0,4500,2,0,0,0
+Keserwan District,20,0,20,5,30,2,20,3,Mayrouba,Keserwan District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,3,12,15,30,5,30,3,Mazareaa Jabal Akroum,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Bsharri District,0,0,20,20,40,10,0,10,Mazraat Assaf,Bsharri District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,0,15,25,35,10,5,5,Mazraat Balda,Akkar Governorate,1,0,0,0,4000,1,0,0,0
+Bsharri District,10,2,20,20,20,5,20,5,Mazraat Bani Saab,Bsharri District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,60,50,5,5,5,4,20,1,Mazraat Bani Sakher,Akkar Governorate,1,0,0,0,2300,1,0,0,1
+Akkar Governorate,1,0,14,40,40,1,2,2,Mazraat Beit Ghattas,Akkar Governorate,1,0,0,0,2320,1,0,0,0
+Mount Lebanon Governorate,1,1,30,30,20,12,5,2,Mazraat Ech-Chouf,Mount Lebanon Governorate,1,0,0,0,10000,1,0,0,0
+Mount Lebanon Governorate,1,0,23,45,20,5,5,1,Mazraat Es-Dahr,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,3,5,17,18,20,12,28,2,Mazraat Et-Teffah,Zgharta District,1,1,0,0,2000,1,0,0,1
+Tyre District,20,20,15,13,20,15,15,2,Mazraat Ez-Zalloutiyeh,Tyre District,1,0,0,0,133,3,0,0,1
+Zgharta District,2,0,15,15,30,10,20,8,Mazraat Harkish,Zgharta District,0,0,1,0,0,0,0,0,0
+Zgharta District,2,0,5,5,38,10,35,5,Mazraat Hokka,Zgharta District,0,0,1,0,0,0,0,0,0
+Tyre District,8,0,5,20,30,5,30,2,Mazraat Mechref,Tyre District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,10,0,20,20,10,20,10,10,Mazraat Swaidan,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Matn District,0,0,18,15,25,8,32,2,Mazraat Yachouaa,Matn District,1,0,0,0,21000,1,0,0,1
+Baalbek-Hermel Governorate,5,5,30,25,15,10,10,5,Mazraat beit Mchaik,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Aley District,5,2,30,5,5,10,5,40,Mcherfeh,Aley District,1,0,0,0,3500,1,0,0,0
+Beqaa Governorate,2,0,20,30,25,3,20,0,Mdoukha,Beqaa Governorate,1,0,0,0,800,1,0,0,0
+Mount Lebanon Governorate,5,1,40,20,15,10,7,3,Mechref,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Batroun District,5,0,20,24,25,5,20,1,Mehmarch,Batroun District,0,0,1,0,0,0,0,0,0
+Hasbaya District,3,0,35,20,10,10,10,12,Meimes,Hasbaya District,1,1,0,0,2700,1,0,0,1
+Marjeyoun District,3,8,20,30,10,10,20,7,Meiss Ej-Jabal,Marjeyoun District,1,1,0,0,15000,2,0,0,1
+Aley District,5,2,15,14,30,10,25,1,Mejdlaiya,Aley District,1,0,0,0,3280,1,0,0,1
+Zgharta District,5,20,20,19,20,6,25,5,Mejdlaiya Zgharta,Zgharta District,1,2,0,0,27000,1,1,1,5
+Akkar Governorate,0,0,20,40,20,10,10,30,Menneaa,Akkar Governorate,1,0,0,0,0,0,0,0,0
+Hasbaya District,1,0,30,25,5,20,10,9,Meri,Hasbaya District,1,0,0,0,3500,1,0,0,0
+MiniyehâDanniyeh District,0,0,25,14,30,8,20,3,Merkebta,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Tyre District,10,0,10,25,20,10,20,5,Merouahine,Tyre District,0,0,1,0,0,0,0,0,0
+Sidon District,25,2,4,10,25,5,30,1,Merouaniyeh,Sidon District,1,0,0,0,1600,5,0,0,2
+North Governorate,5,0,20,35,10,10,10,10,Metrit,North Governorate,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,15,2,16,15,25,9,18,2,Mhaiydseh Rachaya,Beqaa Governorate,1,0,0,0,0,0,0,0,1
+Akkar Governorate,20,10,8,10,15,10,35,2,Mhammaret,Akkar Governorate,1,0,0,0,7000,1,0,0,0
+South Governorate,5,5,20,20,20,10,20,5,Mharbiyeh,South Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,2,5,5,10,27,2,10,1,Michmich Jbeil,Byblos District,1,1,0,0,3333,3,0,0,2
+South Governorate,10,0,30,20,20,5,10,5,Midane Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+"Tripoli District, Lebanon",5,2,20,40,5,15,10,5,Mina ,"Tripoli District, Lebanon",0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,4,20,5,15,30,5,40,1,Minie,MiniyehâDanniyeh District,1,2,0,0,6500,10,0,0,12
+Akkar Governorate,1,1,10,25,40,10,5,9,Minyara,Akkar Governorate,1,0,0,0,3833,3,0,0,6
+Zgharta District,200,0,500,2000,6000,500,4000,0,Miriata,Zgharta District,1,0,0,0,13000,1,0,0,4
+Sidon District,5,20,25,10,25,10,20,5,Miyeh ou Miyeh,Sidon District,0,0,1,0,0,0,0,0,0
+Zgharta District,2,0,40,11,7,15,5,20,Miziara,Zgharta District,1,0,0,0,7000,1,0,0,1
+South Governorate,0,0,30,20,10,20,10,10,Mjaydel Jezzine,South Governorate,1,0,0,0,500,1,0,0,0
+South Governorate,0,1,25,20,20,10,20,5,Mlikh,South Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,30,8,10,20,10,10,17,3,Moqaylbeh,Akkar Governorate,1,0,0,0,2000,3,0,0,0
+Baalbek-Hermel Governorate,50,1,2,20,10,8,10,0,Moqraq,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Matn District,10,20,10,10,30,10,20,10,Moshrea,Matn District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,15,15,10,20,5,30,10,Motel,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,1,5,20,40,15,10,0,Mouanse,Akkar Governorate,1,0,0,0,1500,1,0,0,0
+Akkar Governorate,1,1,9,9,50,10,20,1,Mounjez,Akkar Governorate,1,1,0,0,0,0,0,0,1
+Akkar Governorate,5,5,5,15,32,4,38,1,Mqaiteaa,Akkar Governorate,1,0,0,0,6400,1,0,0,1
+South Governorate,0,0,20,30,10,10,10,20,Mrah El-Hbasse,South Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,5,10,30,20,10,20,10,5,Mrah Es-Sfire,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,20,20,20,10,20,10,10,Mrah Es-Srayj,MiniyehâDanniyeh District,1,1,0,0,1500,2,0,0,0
+Batroun District,1,0,25,20,15,9,20,10,Mrah Ez Ziyat,Batroun District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,0,10,15,20,15,25,5,Mrah Kwakh,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Aley District,0,0,30,20,10,20,5,15,Mraijat,Aley District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,1,1,20,15,25,15,19,5,Mrayjat Zahleh,ZahlÃ© District,1,0,0,0,0,0,0,0,1
+Mount Lebanon Governorate,2,5,40,20,5,10,3,20,Mristi,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Matn District,0,2,35,25,10,15,10,5,Mrouj,Matn District,1,0,0,0,0,0,0,0,2
+Matn District,5,0,40,25,10,5,10,5,Mtayleb,Matn District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,1,0,26,20,30,15,5,3,Mtolleh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Zgharta District,1,0,20,10,30,5,30,4,Mzraat Kefraya,Zgharta District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,9,9,17,20,23,5,21,2,Nabatiyeh,Nabatieh Governorate,1,7,0,2,5714,14,5,3,18
+Nabatieh Governorate,10,10,15,15,15,15,20,10,Nabatiyeh El-Faouka,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,10,2,10,15,25,15,20,5,Nabha Ed-Damdoum,Baalbek-Hermel Governorate,1,0,0,0,7000,1,0,0,0
+Baalbek-Hermel Governorate,15,30,10,20,20,10,20,5,Nabha Mehfara,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,10,10,20,20,10,20,10,10,Nabha Qoudam,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,2,1,15,16,25,5,35,2,Nabi Ayla,ZahlÃ© District,1,0,0,0,0,0,1,1,0
+Baalbek-Hermel Governorate,2,2,10,25,35,15,8,5,Nabi Chit,Baalbek-Hermel Governorate,1,1,0,0,6750,2,0,0,2
+Baalbek-Hermel Governorate,20,20,5,10,30,10,20,5,Nabi Osmane,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,0,0,20,25,25,20,8,2,Nahleh Baalbek,Baalbek-Hermel Governorate,1,0,0,0,0,1,0,0,0
+Mount Lebanon Governorate,5,30,25,25,20,10,10,5,Nahmeh,Mount Lebanon Governorate,1,0,0,0,13250,2,0,0,2
+Byblos District,0,0,20,25,20,10,20,5,Nahr Ibrahim,Byblos District,1,0,0,0,0,0,1,1,0
+Sidon District,10,1,15,15,15,15,20,10,Najjariyeh,Sidon District,1,0,0,0,4780,1,0,0,0
+North Governorate,1,2,15,20,22,10,27,5,Nakhleh,North Governorate,1,0,0,0,0,0,0,0,2
+Akkar Governorate,4,10,10,20,25,20,20,1,Naoura El-Faouqa,Akkar Governorate,1,0,0,0,1000,1,0,0,0
+ZahlÃ© District,30,5,5,10,30,5,20,0,Nasriyet Zahleh,ZahlÃ© District,1,1,0,0,1200,1,0,0,0
+Akkar Governorate,1,0,20,20,19,20,10,10,Nfisseh,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,0,0,15,33,25,10,15,2,Niha El-Chouf,Mount Lebanon Governorate,1,0,0,0,1225,2,0,0,0
+ZahlÃ© District,0,1,25,10,20,15,20,10,Niha Zahleh,ZahlÃ© District,1,0,0,0,1100,1,0,0,0
+MiniyehâDanniyeh District,14,10,3,15,25,7,35,1,Nimrine,MiniyehâDanniyeh District,1,0,0,0,4000,1,0,0,0
+Nabatieh Governorate,4,0,18,22,17,19,16,4,Nmairiyeh,Nabatieh Governorate,1,0,0,0,5686,1,0,0,0
+Akkar Governorate,5,10,10,15,25,7,35,3,Ouada,Akkar Governorate,1,0,0,0,650,2,0,0,1
+South Governorate,0,0,30,15,30,5,18,2,Ouadi Baanqoudaine,South Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,10,0,5,15,25,13,30,2,Ouadi Banhlay,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Matn District,5,0,65,0,20,5,0,5,Ouadi Chahine,Matn District,1,0,0,0,0,0,0,0,2
+Baabda District,1,0,20,20,30,10,10,9,Ouadi Chahrour El Aaoulia,Baabda District,1,0,0,0,3500,1,0,0,0
+Baabda District,0,0,38,20,15,15,4,7,Ouadi Chahrour Es-Soufla,Baabda District,1,0,0,0,0,0,0,0,1
+Mount Lebanon Governorate,5,0,10,15,30,10,30,4,Ouadi Ed-Deir,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,10,10,15,25,10,35,0,Ouadi El-Haour,Akkar Governorate,1,0,0,0,770,1,0,0,0
+Matn District,10,0,5,30,20,20,10,5,Ouadi El-Karm El-Matn,Matn District,0,0,1,0,0,0,0,0,0
+South Governorate,9,1,35,20,15,10,10,0,Ouadi El-Laymoun,South Governorate,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,5,0,30,0,30,30,0,5,Ouadi Es-Sitt,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Hermel District,60,30,0,0,10,0,30,0,Ouadi Faara,Hermel District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,1,20,20,25,15,10,9,Ouadi Khaled,Akkar Governorate,1,0,0,0,2611,9,0,0,0
+"Tripoli District, Lebanon",5,10,10,10,30,10,30,5,Ouadi Nakhleh,"Tripoli District, Lebanon",1,0,0,0,11251,1,0,0,0
+Bsharri District,10,0,20,15,27,10,15,3,Ouadi Qannoubine,Bsharri District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,2,1,20,30,20,8,5,15,Ouardaniyeh,Mount Lebanon Governorate,1,0,0,0,4950,1,1,1,2
+Mount Lebanon Governorate,3,10,20,15,25,7,25,5,Ouarhaniyeh,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,15,2,15,15,17,5,30,3,Qaa Baalbek,Baalbek-Hermel Governorate,1,1,0,0,4333,3,0,0,1
+ZahlÃ© District,2,0,40,20,5,15,5,13,Qaa Er-Rim,ZahlÃ© District,1,0,0,0,4800,1,0,0,0
+Nabatieh Governorate,5,1,24,15,20,15,20,1,Qaaqaaiyet Ej-Jisr,Nabatieh Governorate,1,0,0,0,12000,1,0,0,1
+Sidon District,10,5,12,15,30,10,20,3,Qaaqaiyet Es-Snaoubar,Sidon District,0,0,1,0,0,0,0,0,0
+Matn District,10,10,15,10,30,5,30,0,Qaaqour,Matn District,0,0,0,0,0,0,0,0,0
+Akkar Governorate,10,0,15,15,20,10,20,10,Qabaait,Akkar Governorate,1,0,0,0,4000,2,0,0,2
+ZahlÃ© District,5,5,25,30,10,5,10,15,Qabb Elias,ZahlÃ© District,1,2,0,0,12500,4,0,0,5
+Akkar Governorate,10,2,5,15,25,10,30,5,Qachlaq,Akkar Governorate,1,0,0,0,1000,1,0,0,0
+Byblos District,21,5,5,20,20,2,30,2,Qahmez,Byblos District,0,0,1,0,0,0,0,0,0
+Baabda District,0,0,40,30,10,10,5,5,Qalaa,Baabda District,0,0,1,0,0,0,0,0,0
+"Tripoli District, Lebanon",0,5,15,25,20,20,10,10,Qalamoun,"Tripoli District, Lebanon",1,1,0,0,3750,4,0,0,2
+Bint Jbeil District,0,1,20,17,30,10,20,3,Qalaouiyeh,Bint Jbeil District,0,0,1,0,0,0,0,0,0
+North Governorate,0,1,30,10,30,5,20,5,Qalhat,North Governorate,0,0,1,0,0,0,0,0,0
+Matn District,0,0,35,20,15,25,0,5,Qannebet Salima,Matn District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,2,0,10,20,30,18,20,0,Qantara,Marjeyoun District,1,1,0,0,0,0,0,0,0
+Akkar Governorate,5,0,15,30,30,10,5,5,Qantarat Aakkar,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,10,0,25,10,20,10,20,5,Qanya,Akkar Governorate,1,0,0,0,2100,1,0,0,2
+Bint Jbeil District,20,0,10,20,10,20,20,0,Qaouzah,Bint Jbeil District,1,2,0,1,66,3,2,1,4
+Western Beqaa District,8,3,15,22,21,8,21,5,Qaraaoun,Western Beqaa District,1,0,0,0,4825,2,0,0,2
+Zgharta District,0,0,30,20,5,25,0,20,Qarah Bach,Zgharta District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,2,5,10,50,5,25,0,Qarha,Akkar Governorate,1,0,0,0,1200,1,0,0,0
+MiniyehâDanniyeh District,35,30,2,5,10,10,38,0,Qarhaiya,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,15,5,22,15,10,20,8,10,Qarsaita,MiniyehâDanniyeh District,1,0,0,0,2310,3,0,0,0
+Byblos District,10,0,30,10,15,10,15,10,Qartaba,Byblos District,1,0,0,0,13000,1,0,0,1
+Hermel District,5,2,10,15,25,20,25,0,Qaser,Hermel District,1,1,0,0,4666,3,0,0,1
+South Governorate,5,2,20,15,20,10,20,10,Qatrani,South Governorate,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,4,2,15,20,20,20,20,1,Qattineh-Miniyeh,MiniyehâDanniyeh District,1,0,0,0,950,1,0,0,0
+Bsharri District,3,0,45,20,14,8,5,5,Qaynour,Bsharri District,0,0,1,0,0,0,0,0,0
+South Governorate,25,1,2,10,15,5,42,1,Qaytouleh,South Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,0,0,30,20,20,15,5,10,Qbaiyat Aakkar,Akkar Governorate,1,2,0,0,1000,5,0,0,2
+Western Beqaa District,10,1,30,30,10,5,10,5,Qelaya,Western Beqaa District,1,0,0,0,2500,1,0,0,0
+Matn District,1,2,10,25,20,30,9,5,Qennabet Broummana,Matn District,0,0,1,0,0,0,0,0,0
+Sidon District,10,3,8,25,25,10,20,2,Qennarit,Sidon District,1,0,0,0,12000,1,0,0,0
+Baalbek-Hermel Governorate,50,1,3,5,10,1,30,1,Qild Es Sabea,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Marjeyoun District,1,0,24,30,35,2,7,1,Qlaiaa,Marjeyoun District,1,0,0,0,6550,1,0,0,2
+Tyre District,1,2,14,30,20,5,20,10,Qlaileh Sour,Tyre District,1,0,0,0,4250,2,0,0,2
+Akkar Governorate,0,10,0,0,0,0,0,0,Qleiaat Aakkar,Akkar Governorate,1,0,0,0,8000,1,0,0,0
+Keserwan District,0,0,0,0,0,0,0,100,Qleiaat Kesrouane,Keserwan District,1,0,0,0,0,0,0,0,1
+Akkar Governorate,20,10,10,10,20,10,30,0,Qloud El-Baqieh,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Aley District,3,5,30,30,10,10,7,10,Qmatiyeh,Aley District,1,0,0,0,2000,1,0,0,0
+Bsharri District,1,10,30,40,11,5,10,3,Qnat,Bsharri District,0,0,1,0,0,0,0,0,0
+Baabda District,5,1,27,27,20,6,10,5,Qobbayaa,Baabda District,1,0,0,0,2055,1,0,0,3
+Baabda District,5,0,25,10,15,20,20,5,Qornayel,Baabda District,1,0,0,0,3500,2,0,0,1
+Akkar Governorate,1,3,17,30,25,5,20,2,Qornet Aakkar,Akkar Governorate,1,0,0,0,2500,2,0,0,1
+Matn District,0,0,25,25,10,10,10,20,Qornet El-Hamra,Matn District,1,0,0,0,0,0,0,0,1
+Baabda District,2,0,40,20,10,10,8,10,Qortada,Baabda District,1,0,0,0,0,0,0,0,0
+Akkar Governorate,3,20,2,15,15,25,40,0,Qoubber Chamra,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Sidon District,5,30,10,20,15,5,40,5,Qounaitra,Sidon District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,2,0,15,30,20,8,15,10,Qoussaya,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,20,4,12,30,20,8,10,0,Qraine,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,15,20,8,10,20,1,45,1,Qraiyat,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Baabda District,1,0,40,25,10,22,1,1,Qraiyeh,Baabda District,1,0,0,0,1300,1,0,0,0
+Byblos District,5,0,10,15,30,10,30,0,Qraiyet Jlayse,Byblos District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,10,5,5,20,29,5,25,6,Qsarnaba,Baalbek-Hermel Governorate,1,0,0,0,0,0,0,0,2
+Keserwan District,5,0,38,20,20,10,5,2,Raachine,Keserwan District,1,0,0,0,0,0,0,0,1
+ZahlÃ© District,5,5,10,20,25,5,25,10,Raait,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,0,0,10,10,40,10,30,0,Rabb Et-Tlatine,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Matn District,1,0,72,10,1,5,1,10,Rabieh,Matn District,1,0,0,0,0,0,0,0,1
+Zgharta District,5,2,35,20,5,10,5,20,Rachaaine,Zgharta District,1,0,0,0,2250,2,0,0,0
+Bint Jbeil District,5,1,5,5,35,4,45,1,Rachaf,Bint Jbeil District,0,0,1,0,0,0,0,0,0
+Hasbaya District,2,2,5,15,35,2,40,1,Rachaiya El-Foukhar,Hasbaya District,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,20,4,15,20,17,10,17,1,Rachaya El Wadi,Beqaa Governorate,1,2,0,2,4150,2,2,0,2
+Beqaa Governorate,5,2,25,20,25,10,10,5,Rafid Rachaya,Beqaa Governorate,1,0,0,0,2000,3,0,0,1
+Akkar Governorate,0,0,35,40,10,5,10,0,Rahbeh,Akkar Governorate,1,0,0,0,3766,3,0,0,1
+Baalbek-Hermel Governorate,10,0,8,10,25,20,25,2,Ram,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,5,0,20,30,15,15,10,5,Ramyet Bent Jbeil,Bint Jbeil District,1,0,0,0,950,1,0,0,0
+Baalbek-Hermel Governorate,1,7,22,35,12,15,8,7,Ras Baalbek Ech-Charqi,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Baabda District,2,1,25,25,20,10,15,3,Ras El-Href,Baabda District,0,0,1,0,0,0,0,0,0
+Zgharta District,10,5,20,25,20,3,15,7,Ras Kifa,Zgharta District,0,0,1,0,0,0,0,0,0
+North Governorate,5,5,14,20,25,10,25,1,Ras Masqa,North Governorate,1,4,0,1,8500,2,4,3,5
+Batroun District,3,3,30,30,10,12,5,10,Rasha,Batroun District,0,0,1,0,0,0,0,0,0
+Batroun District,0,0,73,0,0,2,5,20,Rashana,Batroun District,0,0,1,0,0,0,0,0,0
+Western Beqaa District,3,0,4,35,30,6,20,2,Rawda Bekaa,Western Beqaa District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,10,0,5,10,20,10,40,5,Rawda Village,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Keserwan District,0,0,35,35,10,5,10,5,Rayfoun,Keserwan District,1,1,0,0,1800,2,0,0,3
+North Governorate,0,0,38,15,10,30,5,2,Rechdibbine,North Governorate,0,0,1,0,0,0,0,0,0
+Aley District,1,1,53,10,7,3,6,20,Richmaiya,Aley District,1,0,0,0,500,1,0,0,1
+Byblos District,0,0,30,15,15,10,20,10,Rihana,Byblos District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,2,5,13,22,25,15,22,1,Rihaniyet Aakkar,Akkar Governorate,1,0,0,0,1800,1,0,0,0
+MiniyehâDanniyeh District,5,30,30,25,15,5,10,10,Rihaniyet Minie,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+Aley District,0,2,25,30,30,5,5,5,Rijmeh,Aley District,0,0,1,0,0,0,0,0,0
+South Governorate,10,20,20,10,30,10,15,5,Rimat,South Governorate,0,0,1,0,0,0,0,0,0
+Aley District,0,0,50,20,20,5,4,1,Rimhala,Aley District,0,0,1,0,0,0,0,0,0
+Tyre District,5,4,10,10,30,5,35,5,Rmadiyeh,Tyre District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,5,0,20,25,25,10,10,5,Rmeilet Ech-Chouf,Mount Lebanon Governorate,1,0,0,0,2650,1,0,0,2
+South Governorate,0,0,20,20,20,20,20,0,Roum,South Governorate,1,0,0,0,750,1,0,0,0
+Matn District,1,0,30,30,7,10,2,20,Roumieh,Matn District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,1,0,30,20,14,20,5,10,Roumine,Nabatieh Governorate,1,1,0,0,833,3,0,0,0
+Akkar Governorate,5,2,10,14,40,10,20,1,Saadine,Akkar Governorate,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,5,5,30,30,10,5,15,5,Saadnayel,ZahlÃ© District,1,0,0,0,6166,3,0,0,2
+South Governorate,0,0,50,20,10,10,5,5,Sabbah,South Governorate,0,0,1,0,0,0,0,0,0
+Keserwan District,15,1,25,20,20,10,5,5,Safra Kesrouane,Keserwan District,1,0,0,0,9100,1,0,0,0
+Western Beqaa District,5,0,10,25,25,5,20,10,Saghbine,Western Beqaa District,1,0,0,0,7700,1,0,0,2
+Sidon District,3,9,20,27,10,10,20,10,Saida,Sidon District,1,2,0,2,3472,36,3,2,41
+Sidon District,15,15,8,20,20,5,30,2,Saksakiyeh,Sidon District,1,0,0,0,4500,2,0,0,1
+Sidon District,10,0,30,20,20,5,10,5,Salhiyet Saida,Sidon District,0,0,1,0,0,0,0,0,0
+Baabda District,2,1,15,15,17,8,40,3,Salima Baabda,Baabda District,1,0,0,0,5600,1,0,0,1
+Akkar Governorate,35,10,10,20,10,10,10,5,Sammaqiyeh,Akkar Governorate,1,0,0,0,1242,1,0,0,0
+Marjeyoun District,4,4,15,30,11,10,25,5,Saouanet Marjayoun,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,1,1,50,20,2,20,2,5,Sarba En-Nabatieh,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,3,0,10,20,20,35,10,2,Sariita,Byblos District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,10,15,15,25,10,25,5,Sarin Fawqa,Baalbek-Hermel Governorate,1,0,0,0,15000,1,0,0,3
+Akkar Governorate,5,2,20,30,25,0,15,5,Sayssouq,Akkar Governorate,0,0,0,0,0,0,0,0,0
+Zgharta District,1,0,20,35,22,10,7,5,Sebaal Zgharta,Zgharta District,1,0,0,0,750,2,0,0,0
+Hermel District,5,1,30,25,15,15,5,10,Sehjoud,Hermel District,1,0,0,0,1150,2,0,0,0
+Tyre District,5,2,3,20,25,5,40,2,Selaa,Tyre District,1,0,0,0,4500,1,0,0,1
+Batroun District,3,0,25,20,25,11,12,4,Selaata,Batroun District,0,0,1,0,0,0,0,0,0
+Aley District,3,1,20,20,14,20,15,8,Selfaya,Aley District,0,0,1,0,0,0,0,0,0
+Zgharta District,20,2,10,15,15,15,15,10,Seraal,Zgharta District,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,0,0,20,25,15,5,30,5,Serraaine Et-Tahta,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+South Governorate,1,0,20,39,10,10,10,10,Sfaray,South Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,1,1,10,20,36,2,30,1,Sfaynet El-Qaitaa,Akkar Governorate,1,0,0,0,5000,1,0,0,0
+Akkar Governorate,2,0,5,13,28,5,45,2,Sfinet Ed-Draib,Akkar Governorate,1,0,0,0,0,0,0,0,2
+MiniyehâDanniyeh District,5,20,9,15,10,20,40,1,Sfireh,MiniyehâDanniyeh District,1,1,0,0,4333,3,0,0,1
+Hermel District,20,30,30,20,20,30,20,20,Shawagheer El-Faouqa,Hermel District,1,0,0,0,6800,1,0,0,1
+Keserwan District,0,0,20,25,20,15,10,10,Shayleh Kesrouane,Keserwan District,1,0,0,0,0,0,0,0,1
+Mount Lebanon Governorate,2,2,20,20,15,20,20,3,Sibline,Mount Lebanon Governorate,1,0,0,0,9000,1,0,0,1
+Akkar Governorate,0,0,10,20,20,20,30,0,Sindianet Zeidane,Akkar Governorate,1,3,0,0,214,21,0,0,11
+Matn District,1,30,25,10,10,19,10,25,Sinn El-Fil,Matn District,1,3,0,1,45000,2,3,2,7
+Nabatieh Governorate,9,5,20,10,31,5,20,5,Sir El-Gharbiyeh,Nabatieh Governorate,1,1,0,0,10000,1,0,0,0
+Aley District,20,0,20,10,20,5,20,5,Sirhmoul,Aley District,0,0,1,0,0,0,0,0,0
+Western Beqaa District,4,15,17,30,22,7,16,4,Sohmor,Western Beqaa District,1,1,0,0,4000,2,0,0,1
+Western Beqaa District,3,0,20,10,30,10,17,10,Soltan Yacoub el Aradi,Western Beqaa District,1,0,0,0,2000,2,0,0,0
+Western Beqaa District,25,0,10,10,10,10,30,5,Souairi,Western Beqaa District,1,0,0,0,3750,2,0,0,2
+Akkar Governorate,2,20,20,10,50,10,3,5,Souaisset Aakkar,Akkar Governorate,1,0,0,0,2400,1,0,0,0
+Bint Jbeil District,1,0,29,10,20,10,20,10,Soultaniyet Bent Jbeil,Bint Jbeil District,1,0,0,0,0,0,0,0,2
+Akkar Governorate,0,15,0,25,25,0,50,0,Srar,Akkar Governorate,0,0,1,0,0,0,0,0,0
+South Governorate,0,0,8,15,30,5,40,2,Srayri,South Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,5,2,20,20,20,15,15,5,Srifa,Tyre District,0,0,1,0,0,0,0,0,0
+South Governorate,0,0,28,30,10,20,10,2,Taaid,South Governorate,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,3,5,10,40,20,5,20,2,Taalbaya,ZahlÃ© District,0,0,1,0,0,0,0,0,0
+Aley District,2,0,30,15,25,3,25,0,Taazaniyeh,Aley District,1,0,0,0,100,1,0,0,0
+Baalbek-Hermel Governorate,45,30,20,5,3,20,5,2,Taibet Baalbek,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,0,0,20,20,20,10,20,10,Tal Aabbas,Akkar Governorate,1,0,0,0,5000,1,0,0,0
+Baalbek-Hermel Governorate,1,0,7,18,20,2,50,2,Talia,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Akkar Governorate,20,5,10,20,20,15,10,5,Tall Aabbas Ech-Charqi,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Akkar Governorate,10,15,8,10,25,8,35,4,Tall Bireh,Akkar Governorate,1,0,0,0,4000,1,0,0,0
+Akkar Governorate,1,5,4,5,40,0,50,0,Tall Hmayra,Akkar Governorate,1,0,0,0,1000,1,0,0,1
+Akkar Governorate,10,30,10,20,25,15,15,5,Tall Meaayan Tall Kiri,Akkar Governorate,1,0,0,0,8000,1,0,0,0
+Western Beqaa District,2,3,2,15,35,5,40,1,Tall Znoub,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,0,0,35,30,15,5,10,5,Tallet Chattaha,Akkar Governorate,0,0,1,0,0,0,0,0,0
+Marjeyoun District,0,0,0,0,0,0,0,0,Talloussa,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Sidon District,15,2,10,20,25,8,20,2,Tanbourit,Sidon District,0,0,1,0,0,0,0,0,0
+Beqaa Governorate,0,0,15,30,20,1,30,4,Tannoura,Beqaa Governorate,1,2,0,2,60,15,3,1,7
+Batroun District,0,0,35,15,5,10,0,35,Tannourine El-Faouqa,Batroun District,1,0,0,0,8000,2,0,0,1
+Baalbek-Hermel Governorate,10,15,15,22,25,6,15,7,Taraiya,Baalbek-Hermel Governorate,1,0,0,0,6000,2,0,0,0
+Baabda District,5,3,15,25,20,20,10,5,Tarchich,Baabda District,0,0,1,0,0,0,0,0,0
+Byblos District,3,0,20,20,20,5,15,17,Tartij,Byblos District,1,0,0,0,3155,1,0,0,0
+Baalbek-Hermel Governorate,5,1,15,15,15,15,30,5,Tawfiqiya,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,15,5,20,10,20,15,10,10,Tayr Debbeh,Tyre District,0,0,1,0,0,0,0,0,0
+Tyre District,2,4,40,20,9,10,15,4,Tayr Falsay,Tyre District,1,0,0,0,0,1,0,0,0
+Sidon District,3,5,20,25,15,20,10,7,Teffahta,Sidon District,1,0,0,0,6800,1,0,0,0
+Baalbek-Hermel Governorate,30,1,5,10,15,12,25,3,Temnine El-Faouqa,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,5,2,5,23,40,5,20,2,Temnine Et-Tahta,Baalbek-Hermel Governorate,1,0,0,0,11000,1,0,0,0
+ZahlÃ© District,20,2,20,14,14,8,18,6,Terbol Zahleh,ZahlÃ© District,1,0,0,0,3800,1,0,0,1
+Batroun District,1,0,40,25,16,5,8,5,Thoum,Batroun District,0,0,1,0,0,0,0,0,0
+Bint Jbeil District,1,1,35,35,5,14,5,5,Tibnine,Bint Jbeil District,1,2,0,0,7500,2,0,0,4
+Akkar Governorate,1,5,10,15,25,15,30,4,Tikrit,Akkar Governorate,1,1,0,0,20000,1,0,0,3
+Akkar Governorate,0,1,4,20,40,5,30,1,Tleil,Akkar Governorate,1,0,0,0,1280,1,0,0,0
+MiniyehâDanniyeh District,2,0,20,10,20,10,30,8,Torbol Menie,MiniyehâDanniyeh District,1,0,0,0,650,1,0,0,0
+Zgharta District,5,1,20,20,15,20,15,5,Toula,Zgharta District,0,0,1,0,0,0,0,0,0
+Batroun District,1,0,15,50,14,10,5,5,Toula El-Batroun,Batroun District,0,0,1,0,0,0,0,0,0
+Marjeyoun District,5,1,10,20,25,7,31,2,Touline,Marjeyoun District,0,0,1,0,0,0,0,0,0
+Tyre District,5,2,25,30,10,10,5,15,Toura,Tyre District,1,0,0,0,4000,2,0,0,0
+Akkar Governorate,10,2,10,15,20,10,30,5,Tshea,Akkar Governorate,1,0,0,0,5400,1,0,0,3
+Byblos District,1,0,60,15,10,6,3,5,Vidar,Byblos District,1,1,0,0,8250,1,1,1,0
+South Governorate,0,0,18,18,18,18,10,18,Wadi Jezzine,South Governorate,0,0,1,0,0,0,0,0,0
+Baalbek-Hermel Governorate,2,1,40,28,10,10,5,5,Yammouneh,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Tyre District,5,1,10,15,20,20,25,5,Yanouh Sour,Tyre District,1,0,0,0,2000,1,0,0,1
+Beqaa Governorate,5,0,20,30,20,70,5,13,Yanta,Beqaa Governorate,1,0,0,0,4000,1,0,0,0
+Bint Jbeil District,5,4,30,30,5,20,5,5,Yater,Bint Jbeil District,1,0,0,0,3050,4,0,0,4
+Nabatieh Governorate,1,0,19,20,10,30,10,10,Yohmor En-Nabatiyeh,Nabatieh Governorate,1,0,0,0,3500,1,0,0,0
+Western Beqaa District,4,5,14,20,25,10,25,2,Yohmor West Bekaa,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Keserwan District,0,0,25,20,20,5,25,5,Zaaitreh,Keserwan District,0,0,1,0,0,0,0,0,0
+Mount Lebanon Governorate,3,0,60,17,10,6,1,3,Zaarouriyeh,Mount Lebanon Governorate,1,0,0,0,1700,2,0,0,0
+Baalbek-Hermel Governorate,15,2,10,18,25,10,20,2,Zabboud,Baalbek-Hermel Governorate,1,0,0,0,3000,1,0,0,0
+Matn District,0,0,20,20,10,20,10,20,Zabbougha,Matn District,0,0,1,0,0,0,0,0,0
+MiniyehâDanniyeh District,50,5,0,0,20,0,30,0,Zaghartaghrine,MiniyehâDanniyeh District,0,0,1,0,0,0,0,0,0
+ZahlÃ© District,5,15,12,20,20,30,10,3,Zahleh El-Maallaqa,ZahlÃ© District,1,3,0,5,13846,13,10,5,14
+Keserwan District,5,0,20,13,40,5,15,2,Zaitoun,Keserwan District,0,0,1,0,0,0,0,0,0
+Matn District,0,0,35,10,30,10,5,10,Zakrit,Matn District,0,0,1,0,0,0,0,0,0
+North Governorate,4,0,22,15,25,4,26,4,Zakroun,North Governorate,0,0,1,0,0,0,0,0,0
+Matn District,0,1,50,30,3,5,2,10,Zalqa,Matn District,1,0,0,0,27000,1,0,0,4
+Baabda District,5,0,25,30,20,10,5,5,Zandouqa,Baabda District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,5,3,20,20,20,20,10,5,Zaoutar Ech-Charqiyeh,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,0,0,0,0,0,0,0,0,Zaoutar El-Gharbiyeh,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Byblos District,5,1,10,20,20,15,20,10,Zebdine,Byblos District,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,2,2,20,45,10,10,8,5,Zefta,Nabatieh Governorate,1,0,0,0,5000,1,0,0,1
+Sidon District,1,10,10,30,20,25,10,4,Zeita,Sidon District,0,0,1,0,0,0,0,0,0
+Zgharta District,0,0,4,3,4,2,4,2,Zgharta-Ehden,Zgharta District,1,2,0,0,4375,8,1,1,1
+South Governorate,5,0,20,30,25,5,10,5,Zhilta,South Governorate,0,0,1,0,0,0,0,0,0
+Nabatieh Governorate,15,1,20,20,20,5,20,0,Zibdine En-Nabatiyeh,Nabatieh Governorate,0,0,1,0,0,0,0,0,0
+Western Beqaa District,5,2,39,20,10,10,15,1,Zilaya,Western Beqaa District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,3,0,15,30,30,10,10,2,Zouarib,Akkar Governorate,1,0,0,0,0,0,0,0,1
+Matn District,10,2,15,25,30,5,5,10,Zouk El-Kharab,Matn District,1,3,0,0,54000,1,0,0,3
+Keserwan District,0,0,5,40,40,5,5,5,Zouk Mkayel,Keserwan District,1,1,0,0,45000,1,1,1,3
+Keserwan District,20,15,25,20,5,15,5,10,Zouk Mousbeh,Keserwan District,1,0,0,0,82000,1,1,1,2
+Akkar Governorate,10,5,10,15,25,5,30,5,Zouq El Hosniyeh,Akkar Governorate,1,0,0,0,5300,1,0,0,0
+Akkar Governorate,10,5,15,10,20,20,20,5,Zouq El-Hadara,Akkar Governorate,1,0,0,0,137,4,0,0,0
+Akkar Governorate,2,1,30,50,10,2,5,1,Zouq El-Hbalsa,Akkar Governorate,1,0,0,0,1048,1,0,0,0
+Sidon District,1,1,20,30,15,10,15,9,Zrariyeh,Sidon District,1,1,0,0,7000,2,0,0,2
+Baalbek-Hermel Governorate,5,0,15,30,20,15,10,5,Zrazeer,Baalbek-Hermel Governorate,0,0,1,0,0,0,0,0,0
+Matn District,5,0,50,10,10,10,5,10,aain Aalaq,Matn District,0,0,1,0,0,0,0,0,0
+Akkar Governorate,5,20,10,15,20,20,25,5,berqayel,Akkar Governorate,1,1,0,0,4400,5,0,0,2
+Keserwan District,2,0,0,18,30,0,50,0,ebra wChouane,Keserwan District,0,0,1,0,0,0,0,0,0
+Batroun District,0,0,10,30,25,10,20,5,hadtoun,Batroun District,0,0,1,0,0,0,0,0,0
+Hermel District,1,60,10,15,25,13,35,1,jouar Hasheesh,Hermel District,1,0,0,0,3300,1,0,0,0
+Mount Lebanon Governorate,5,3,15,15,25,15,20,5,mazboud,Mount Lebanon Governorate,0,0,1,0,0,0,0,0,0
+Baabda District,5,1,20,20,20,20,5,10,shebaneye,Baabda District,1,0,0,0,3000,1,0,0,0
+MiniyehâDanniyeh District,10,20,18,20,20,10,20,2,tarane,MiniyehâDanniyeh District,1,0,0,0,2000,2,0,0,0
